@@ -336,53 +336,33 @@ section > .lead { margin-bottom: 28px; }
 .store-label { font-size: 0.72rem; opacity: 0.85; }
 .store-name { font-size: 1.05rem; font-weight: 700; }
 
-/* Google Play rozeti (TR: görsel, EN: HTML) */
+/* ===== Google Play rozeti (TR görseli ve EN sürümü) ===== */
+.dl-card-android { flex: 0 0 273px; width: 273px; max-width: 273px; }
 .store-badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 180px;
+  display: block;
+  width: 225px;
   max-width: 100%;
   margin: 0 auto;
-  border-radius: 10px;
+  border-radius: 8px;
   transition: transform .15s ease;
 }
 .store-badge:hover { transform: translateY(-2px); text-decoration: none; }
-.store-badge img { display: block; width: 100%; height: auto; }
-.store-badge-en {
-  background: #000000;
-  color: #ffffff;
-  border: 1px solid #a6a6a6;
-  padding: 8px 14px;
-  gap: 10px;
-  justify-content: flex-start;
-  text-align: left;
-  height: 58px;
-  width: 180px;
-}
-.store-badge-en svg { width: 28px; height: 28px; flex: 0 0 28px; fill: currentColor; }
-.store-badge-en span { display: flex; flex-direction: column; line-height: 1.1; }
-.store-badge-en small { font-size: 0.7rem; }
-.store-badge-en b { font-size: 1.2rem; font-weight: 700; letter-spacing: -0.01em; }
-
-/* Google Play rozeti: TR görseli ve EN sürümü */
-.store-badge { display: block; width: 100%; max-width: 200px; margin: 0 auto; }
-.store-badge img { display: block; width: 100%; height: auto; }
-.store-badge:hover { transform: translateY(-2px); transition: transform .15s ease; }
+.store-badge img { display: block; width: 225px; height: auto; max-width: 100%; }
 .store-badge-en {
   display: flex;
   flex-direction: column;
+  justify-content: center;
   align-items: flex-start;
   gap: 2px;
-  width: 100%;
-  padding: 8px 14px;
-  border-radius: 10px;
+  width: 225px;
+  height: 73px;
+  padding: 0 16px;
   background: #000000;
   color: #ffffff;
   border: 1px solid #a6a6a6;
-  text-decoration: none;
+  text-align: left;
 }
-.store-badge-en:hover { text-decoration: none; color: #ffffff; }
-.store-badge-en .sb-label { font-size: 0.7rem; line-height: 1.1; }
-.store-badge-en .sb-name { display: flex; align-items: center; gap: 6px; font-size: 1.25rem; font-weight: 600; line-height: 1.1; }
-.store-badge-en .sb-name svg { width: 22px; height: 22px; flex: 0 0 22px; fill: #ffffff; }
+.store-badge-en:hover { color: #ffffff; text-decoration: none; }
+.store-badge-en .sb-label { font-size: 0.72rem; line-height: 1.1; }
+.store-badge-en .sb-name { display: flex; align-items: center; gap: 8px; font-size: 1.3rem; font-weight: 600; line-height: 1.1; color: #ffffff; }
+.store-badge-en .sb-name svg { width: 26px; height: 26px; flex: 0 0 26px; fill: #ffffff; }
