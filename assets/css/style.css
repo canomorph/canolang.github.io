@@ -32,7 +32,7 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 
 body {
   margin: 0;
@@ -317,3 +317,8 @@ section > .lead { margin-bottom: 28px; }
   .dl-grid, .req-grid { flex-direction: column; align-items: center; }
   .dl-card, .req-card { flex: 0 0 auto; width: 100%; max-width: 340px; }
 }
+
+/* Google Play simgesi: buton ve mağaza kartlarında */
+.btn svg, .store > svg { width: 22px; height: 22px; fill: currentColor; flex: 0 0 auto; }
+.store { flex-direction: row; align-items: center; gap: 12px; }
+.store > span:last-child { display: flex; flex-direction: column; }
