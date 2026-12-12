@@ -16,75 +16,81 @@
 <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body>
-<header class="topbar"><div class="wrap nav">
-<a class="brand" href="index.html"><img src="../assets/img/icon.png" alt="">CanoLang</a>
-<button class="menu-btn" aria-label="Menü" aria-expanded="false" aria-controls="menu">☰</button>
-<nav id="menu">
-<a href="index.html" aria-current="page">Ana Sayfa</a>
-<a href="ozellikler.html">Özellikler</a>
-<a href="sss.html">SSS</a>
-<a href="gizlilik.html">Gizlilik Politikası</a>
-<a href="kosullar.html">Hüküm ve Kullanım Koşulları</a>
-<a href="hakkinda.html">Hakkında</a>
-<a href="iletisim.html">İletişim</a>
-</nav>
-<div class="lang">
-<a href="../tr/index.html" data-lang="tr" aria-current="true">TR</a>
-<span>|</span>
-<a href="../en/index.html" data-lang="en" aria-current="false">EN</a>
-</div>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img class="logo" src="../assets/img/icon.png" alt="">CanoLang</a>
+<nav class="menu" aria-label="Menu"><a href="index.html" aria-current="page">Ana Sayfa</a><a href="ozellikler.html">Özellikler</a><a href="sss.html">SSS</a><a href="gizlilik.html">Gizlilik Politikası</a><a href="kosullar.html">Hüküm ve Kullanım Koşulları</a><a href="hakkinda.html">Hakkında</a><a href="iletisim.html">İletişim</a>
+<select class="lang" aria-label="Dil" data-tr="../tr/index.html" data-en="../en/index.html">
+<option value="tr" selected>Türkçe</option>
+<option value="en">English</option>
+</select></nav>
 </div></header>
 <main>
 
-<section class="hero"><div class="wrap">
-<div>
-<h1>Tek uygulamada İngilizce çalışma.</h1>
+<section class="hero">
+<h1>İngilizce çalışmanın hepsi tek uygulamada.</h1>
 <p class="lead">CanoLang; kelime kartları, phrasal verbs, paragraf okuma, cümle çevirisi ve deneme sınavlarıyla YDS, YÖKDİL ve A1 seviyesine hazırlanmanıza yardımcı olur. Hesap gerektirmez, çevrimdışı çalışır.</p>
-<div class="btn-row">
-<a class="btn primary" href="#">Google Play'den indir</a>
+<div class="actions">
+<a class="btn btn-primary" href="#">Google Play'den indir</a>
 <a class="btn" href="ozellikler.html">Özellikleri gör</a>
 </div>
-</div>
-<div class="hero-art"><img src="../assets/img/icon.png" alt="CanoLang simgesi" style="max-width:150px;margin:0 auto 18px;border-radius:32px"></div>
-</div></section>
+</section>
 
-<section><div class="wrap">
+<section id="ozellikler">
 <h2>Neler var?</h2>
-<p class="lead">Beş çalışma bölümü, tek bir yerde.</p>
-<div class="grid">
-<div class="card"><span class="tag">Kelime</span><h3>Kelime kartları</h3><p class="muted">YDS, YÖKDİL ve A1 kelime listeleri. Öğren, kart, test, yazarak çalış ve doğru/yanlış modları.</p></div>
-<div class="card"><span class="tag">Phrasal</span><h3>Phrasal verbs</h3><p class="muted">Phrasal verb listeleri aynı çalışma modlarıyla.</p></div>
-<div class="card"><span class="tag">Okuma</span><h3>Paragraf okuma</h3><p class="muted">Sosyal, fen ve sağlık konularında A1'den C2'ye kadar metinler.</p></div>
-<div class="card"><span class="tag">Çeviri</span><h3>Cümle çevirisi</h3><p class="muted">Konu ve seviyeye göre yazarak çeviri pratiği.</p></div>
-<div class="card accent"><span class="tag">Sınav</span><h3>Deneme sınavları</h3><p class="muted">40 soru, 90 dakika, 100 puan. Çözüm sonrası yanlışların açıklamaları.</p></div>
+<p class="lead">Beş çalışma bölümü ve takip araçları tek yerde.</p>
+<div class="features">
+<div class="card"><h3>Kelime kartları</h3><p>YDS, YÖKDİL ve A1 listeleri. Öğren, kart, test, yazarak çalış ve doğru/yanlış modları.</p></div>
+<div class="card"><h3>Phrasal verbs</h3><p>Phrasal verb listeleri, aynı beş çalışma modunda.</p></div>
+<div class="card"><h3>Paragraf okuma</h3><p>Sosyal, fen ve sağlık konularında A1'den C2'ye kadar metinler.</p></div>
+<div class="card"><h3>Cümle çevirisi</h3><p>Konu ve seviyeye göre yazarak çeviri pratiği.</p></div>
+<div class="card"><h3>Deneme sınavları</h3><p>40 soru, 90 dakika, 100 puan. Çözüm sonrası yanlışların açıklamaları.</p></div>
+<div class="card"><h3>Sınav takvimi</h3><p>YDS, YÖKDİL ve e-YDS tarihlerini takip edin, sınav için hatırlatıcı kurun.</p></div>
 </div>
-<figure class="shot"><img src="../assets/img/screenshots/ana-ekran.png" alt="CanoLang ana ekranı"><figcaption>CanoLang ana ekranı: kelime kartları, phrasal verbs, paragraf okuma ve cümle çevirisi.</figcaption></figure>
-</div></section>
+</section>
 
-<section><div class="wrap">
-<h2>Sınav takvimi ve hatırlatıcılar</h2>
-<div class="grid">
-<div class="card"><h3>Sınav takvimi</h3><p class="muted">YDS, YÖKDİL ve e-YDS sınav tarihlerini takip edin. Sınavı takviminize ekleyin ve sınav için hatırlatıcı kurun.</p></div>
-<div class="card"><h3>Günlük hedef</h3><p class="muted">Modül başına günlük hedef belirleyin ve ilerlemenizi takip edin.</p></div>
-<div class="card"><h3>Hatırlatıcılar</h3><p class="muted">Tek seferlik veya günlük çalışma bildirimleri. Sessiz saatleri siz belirlersiniz.</p></div>
+<section>
+<div class="feature-row">
+<figure><img src="../assets/img/screenshots/ana-ekran.png" alt="CanoLang ana ekranı"></figure>
+<div class="feature-text">
+<h3>Günlük hedef ve ilerleme</h3>
+<p>Modül başına günlük hedef belirleyin, ilerlemenizi takip edin. Tek seferlik ya da günlük çalışma hatırlatıcıları kurarak düzenli çalışmanızı sürdürün. Sessiz saatleri siz seçersiniz.</p>
 </div>
-</div></section>
+</div>
+</section>
 
-<section><div class="wrap">
-<h2>Ücretsiz ve Premium</h2>
-<p class="lead">Ücretsiz sürümde veriler ve çalışmalar sınırlıdır. CanoLang Premium ile tüm içeriklere erişebilirsiniz.</p>
-<div class="notice"><strong>Tek seferlik ödeme, abonelik yok.</strong> Satın alma Google hesabınıza bağlanır. Uygulamayı silip yeniden yüklediğinizde aynı Google hesabıyla satın almayı geri yükleyebilirsiniz.</div>
-</div></section>
+<section>
+<div class="card center">
+<h3>Ücretsiz ve Premium</h3>
+<p>Ücretsiz sürümde veriler ve çalışmalar sınırlıdır. CanoLang Premium ile tüm içeriklere erişebilirsiniz. Tek seferlik ödeme, abonelik yok. Satın alma Google hesabınıza bağlanır; uygulamayı yeniden yüklediğinizde aynı hesapla geri yükleyebilirsiniz.</p>
+</div>
+</section>
 
-<section><div class="wrap">
-<h2>İndir</h2><p class="lead">CanoLang şimdilik Android için Google Play üzerinden indirilebilir.</p><div class="dl-list"><a href="#">Google Play'den indir</a><a href="#" data-optional>Windows</a><a href="#" data-optional>macOS</a><a href="#" data-optional>iOS</a><a href="#" data-optional>Web</a><a href="#" data-optional>Linux</a></div>
-</div></section>
+<section id="indir">
+<h2>İndir</h2>
+<p class="lead">CanoLang şimdilik Android için Google Play üzerinden indirilebilir.</p>
+<div class="dl-grid"><div class="dl-card"><h3>Android</h3>
+<div class="stores"><a class="store" href="#"><span class="store-label">Google Play'de</span><span class="store-name">Google Play</span></a></div>
+</div>
+<div class="dl-card" data-optional><h3>Windows</h3><a class="btn btn-primary" href="#">Windows için indir</a></div>
+<div class="dl-card" data-optional><h3>macOS</h3><a class="btn btn-primary" href="#">macOS için indir</a></div>
+<div class="dl-card" data-optional><h3>iOS</h3><a class="btn btn-primary" href="#">iOS için indir</a></div>
+<div class="dl-card" data-optional><h3>Web</h3><a class="btn btn-primary" href="#">Web için indir</a></div>
+<div class="dl-card" data-optional><h3>Linux</h3><a class="btn btn-primary" href="#">Linux için indir</a></div></div>
+</section>
+
+<section>
+<h2>Gereksinimler</h2>
+<div class="req-grid">
+<div class="req-card"><h3>Platform</h3><p>Android 6.0 ve üzeri</p></div>
+<div class="req-card"><h3>Hesap</h3><p>Gerekmez</p></div>
+<div class="req-card"><h3>İnternet</h3><p>Çevrimdışı çalışır</p></div>
+</div>
+</section>
 
 </main>
-<footer><div class="wrap">
-<div><strong>CanoLang</strong><br><small>İngilizce öğrenmek için çevrimdışı uygulama.<br>Geliştirici: Canomorph Creative · <a href="https://canomorph.github.io">canomorph.github.io</a></small></div>
-<nav><a href="ozellikler.html">Özellikler</a><a href="sss.html">SSS</a><a href="gizlilik.html">Gizlilik Politikası</a><a href="kosullar.html">Hüküm ve Kullanım Koşulları</a><a href="hakkinda.html">Hakkında</a><a href="iletisim.html">İletişim</a></nav>
-<small>© <span class="year"></span> Canomorph Creative. Tüm hakları saklıdır.</small>
+<footer class="foot"><div class="wrap">
+<div>© <span class="year"></span> CanoLang · Canomorph Creative. Tüm hakları saklıdır.<br>İngilizce öğrenmek için çevrimdışı uygulama. Geliştirici: Canomorph Creative · <a href="https://canomorph.github.io">canomorph.github.io</a></div>
+<nav class="foot-links"><a href="ozellikler.html">Özellikler</a><a href="sss.html">SSS</a><a href="gizlilik.html">Gizlilik Politikası</a><a href="kosullar.html">Hüküm ve Kullanım Koşulları</a><a href="hakkinda.html">Hakkında</a><a href="iletisim.html">İletişim</a></nav>
 </div></footer>
 <script src="../assets/js/main.js"></script>
 </body>

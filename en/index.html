@@ -16,75 +16,81 @@
 <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body>
-<header class="topbar"><div class="wrap nav">
-<a class="brand" href="index.html"><img src="../assets/img/icon.png" alt="">CanoLang</a>
-<button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
-<nav id="menu">
-<a href="index.html" aria-current="page">Home</a>
-<a href="features.html">Features</a>
-<a href="faq.html">FAQ</a>
-<a href="privacy.html">Privacy Policy</a>
-<a href="terms.html">Terms of Use</a>
-<a href="about.html">About</a>
-<a href="contact.html">Contact</a>
-</nav>
-<div class="lang">
-<a href="../tr/index.html" data-lang="tr" aria-current="false">TR</a>
-<span>|</span>
-<a href="../en/index.html" data-lang="en" aria-current="true">EN</a>
-</div>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img class="logo" src="../assets/img/icon.png" alt="">CanoLang</a>
+<nav class="menu" aria-label="Menu"><a href="index.html" aria-current="page">Home</a><a href="features.html">Features</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+<select class="lang" aria-label="Language" data-tr="../tr/index.html" data-en="../en/index.html">
+<option value="tr">Türkçe</option>
+<option value="en" selected>English</option>
+</select></nav>
 </div></header>
 <main>
 
-<section class="hero"><div class="wrap">
-<div>
+<section class="hero">
 <h1>English study, in one app.</h1>
 <p class="lead">CanoLang helps you prepare for YDS, YÖKDİL and A1 with vocabulary cards, phrasal verbs, reading passages, sentence translation and practice exams. No account needed, works offline.</p>
-<div class="btn-row">
-<a class="btn primary" href="#">Get it on Google Play</a>
+<div class="actions">
+<a class="btn btn-primary" href="#">Get it on Google Play</a>
 <a class="btn" href="features.html">See features</a>
 </div>
-</div>
-<div class="hero-art"><img src="../assets/img/icon.png" alt="CanoLang icon" style="max-width:150px;margin:0 auto 18px;border-radius:32px"></div>
-</div></section>
+</section>
 
-<section><div class="wrap">
+<section id="features">
 <h2>What's inside</h2>
-<p class="lead">Five study sections in one place.</p>
-<div class="grid">
-<div class="card"><span class="tag">Vocabulary</span><h3>Vocabulary cards</h3><p class="muted">YDS, YÖKDİL and A1 word lists. Learn, card, test, written answer and true/false modes.</p></div>
-<div class="card"><span class="tag">Phrasal</span><h3>Phrasal verbs</h3><p class="muted">Phrasal verb lists with the same study modes.</p></div>
-<div class="card"><span class="tag">Reading</span><h3>Reading passages</h3><p class="muted">Social, science and health topics, from A1 to C2.</p></div>
-<div class="card"><span class="tag">Translation</span><h3>Sentence translation</h3><p class="muted">Write translations by topic and level.</p></div>
-<div class="card accent"><span class="tag">Exams</span><h3>Practice exams</h3><p class="muted">40 questions, 90 minutes, 100 points. Explanations for wrong answers after each test.</p></div>
+<p class="lead">Five study sections and progress tools in one place.</p>
+<div class="features">
+<div class="card"><h3>Vocabulary cards</h3><p>YDS, YÖKDİL and A1 word lists. Learn, card, test, written answer and true/false modes.</p></div>
+<div class="card"><h3>Phrasal verbs</h3><p>Phrasal verb lists with the same five study modes.</p></div>
+<div class="card"><h3>Reading passages</h3><p>Social, science and health topics, from A1 to C2.</p></div>
+<div class="card"><h3>Sentence translation</h3><p>Write translations by topic and level.</p></div>
+<div class="card"><h3>Practice exams</h3><p>40 questions, 90 minutes, 100 points. Explanations for wrong answers.</p></div>
+<div class="card"><h3>Exam calendar</h3><p>Follow YDS, YÖKDİL and e-YDS dates and set exam reminders.</p></div>
 </div>
-<figure class="shot"><img src="../assets/img/screenshots/ana-ekran.png" alt="CanoLang home screen"><figcaption>CanoLang home screen: vocabulary cards, phrasal verbs, reading and sentence translation.</figcaption></figure>
-</div></section>
+</section>
 
-<section><div class="wrap">
-<h2>Exam calendar and reminders</h2>
-<div class="grid">
-<div class="card"><h3>Exam calendar</h3><p class="muted">Follow YDS, YÖKDİL and e-YDS exam dates. Add exams to your calendar and set reminders.</p></div>
-<div class="card"><h3>Daily goal</h3><p class="muted">Set a daily goal for each module and track your progress.</p></div>
-<div class="card"><h3>Reminders</h3><p class="muted">One-time or daily study notifications. You choose the quiet hours.</p></div>
+<section>
+<div class="feature-row">
+<figure><img src="../assets/img/screenshots/ana-ekran.png" alt="CanoLang home screen"></figure>
+<div class="feature-text">
+<h3>Daily goals and progress</h3>
+<p>Set a daily goal for each module and track your progress. Create one-time or daily study reminders and choose your own quiet hours.</p>
 </div>
-</div></section>
+</div>
+</section>
 
-<section><div class="wrap">
-<h2>Free and Premium</h2>
-<p class="lead">The free version has limited data and study features. CanoLang Premium unlocks all content.</p>
-<div class="notice"><strong>One-time payment, no subscription.</strong> The purchase is linked to your Google account. If you reinstall the app, you can restore the purchase with the same Google account.</div>
-</div></section>
+<section>
+<div class="card center">
+<h3>Free and Premium</h3>
+<p>The free version has limited data and study features. CanoLang Premium unlocks all content. One-time payment, no subscription. The purchase is linked to your Google account, so you can restore it on a reinstall.</p>
+</div>
+</section>
 
-<section><div class="wrap">
-<h2>Download</h2><p class="lead">CanoLang is currently available for Android on Google Play.</p><div class="dl-list"><a href="#">Get it on Google Play</a><a href="#" data-optional>Windows</a><a href="#" data-optional>macOS</a><a href="#" data-optional>iOS</a><a href="#" data-optional>Web</a><a href="#" data-optional>Linux</a></div>
-</div></section>
+<section id="download">
+<h2>Download</h2>
+<p class="lead">CanoLang is currently available for Android on Google Play.</p>
+<div class="dl-grid"><div class="dl-card"><h3>Android</h3>
+<div class="stores"><a class="store" href="#"><span class="store-label">Get it on</span><span class="store-name">Google Play</span></a></div>
+</div>
+<div class="dl-card" data-optional><h3>Windows</h3><a class="btn btn-primary" href="#">Download for Windows</a></div>
+<div class="dl-card" data-optional><h3>macOS</h3><a class="btn btn-primary" href="#">Download for macOS</a></div>
+<div class="dl-card" data-optional><h3>iOS</h3><a class="btn btn-primary" href="#">Download for iOS</a></div>
+<div class="dl-card" data-optional><h3>Web</h3><a class="btn btn-primary" href="#">Download for Web</a></div>
+<div class="dl-card" data-optional><h3>Linux</h3><a class="btn btn-primary" href="#">Download for Linux</a></div></div>
+</section>
+
+<section>
+<h2>Requirements</h2>
+<div class="req-grid">
+<div class="req-card"><h3>Platform</h3><p>Android 6.0 and later</p></div>
+<div class="req-card"><h3>Account</h3><p>Not required</p></div>
+<div class="req-card"><h3>Internet</h3><p>Works offline</p></div>
+</div>
+</section>
 
 </main>
-<footer><div class="wrap">
-<div><strong>CanoLang</strong><br><small>An offline app for learning English.<br>Developer: Canomorph Creative · <a href="https://canomorph.github.io">canomorph.github.io</a></small></div>
-<nav><a href="features.html">Features</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
-<small>© <span class="year"></span> Canomorph Creative. All rights reserved.</small>
+<footer class="foot"><div class="wrap">
+<div>© <span class="year"></span> CanoLang · Canomorph Creative. All rights reserved.<br>An offline app for learning English. Developer: Canomorph Creative · <a href="https://canomorph.github.io">canomorph.github.io</a></div>
+<nav class="foot-links"><a href="features.html">Features</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
 </div></footer>
 <script src="../assets/js/main.js"></script>
 </body>

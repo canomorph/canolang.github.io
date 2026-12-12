@@ -16,27 +16,17 @@
 <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body>
-<header class="topbar"><div class="wrap nav">
-<a class="brand" href="index.html"><img src="../assets/img/icon.png" alt="">CanoLang</a>
-<button class="menu-btn" aria-label="Menü" aria-expanded="false" aria-controls="menu">☰</button>
-<nav id="menu">
-<a href="index.html">Ana Sayfa</a>
-<a href="ozellikler.html">Özellikler</a>
-<a href="sss.html" aria-current="page">SSS</a>
-<a href="gizlilik.html">Gizlilik Politikası</a>
-<a href="kosullar.html">Hüküm ve Kullanım Koşulları</a>
-<a href="hakkinda.html">Hakkında</a>
-<a href="iletisim.html">İletişim</a>
-</nav>
-<div class="lang">
-<a href="../tr/sss.html" data-lang="tr" aria-current="true">TR</a>
-<span>|</span>
-<a href="../en/faq.html" data-lang="en" aria-current="false">EN</a>
-</div>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img class="logo" src="../assets/img/icon.png" alt="">CanoLang</a>
+<nav class="menu" aria-label="Menu"><a href="index.html">Ana Sayfa</a><a href="ozellikler.html">Özellikler</a><a href="sss.html" aria-current="page">SSS</a><a href="gizlilik.html">Gizlilik Politikası</a><a href="kosullar.html">Hüküm ve Kullanım Koşulları</a><a href="hakkinda.html">Hakkında</a><a href="iletisim.html">İletişim</a>
+<select class="lang" aria-label="Dil" data-tr="../tr/sss.html" data-en="../en/faq.html">
+<option value="tr" selected>Türkçe</option>
+<option value="en">English</option>
+</select></nav>
 </div></header>
 <main>
 
-<section><div class="wrap doc">
+<section class="page"><div class="legal">
 <h1>Sık Sorulan Sorular</h1>
 <div class="faq">
 <details><summary>CanoLang için hesap gerekiyor mu?</summary><p>Hayır. Hesap oluşturmanız gerekmez.</p></details>
@@ -55,10 +45,9 @@
 </div></section>
 
 </main>
-<footer><div class="wrap">
-<div><strong>CanoLang</strong><br><small>İngilizce öğrenmek için çevrimdışı uygulama.<br>Geliştirici: Canomorph Creative · <a href="https://canomorph.github.io">canomorph.github.io</a></small></div>
-<nav><a href="ozellikler.html">Özellikler</a><a href="sss.html">SSS</a><a href="gizlilik.html">Gizlilik Politikası</a><a href="kosullar.html">Hüküm ve Kullanım Koşulları</a><a href="hakkinda.html">Hakkında</a><a href="iletisim.html">İletişim</a></nav>
-<small>© <span class="year"></span> Canomorph Creative. Tüm hakları saklıdır.</small>
+<footer class="foot"><div class="wrap">
+<div>© <span class="year"></span> CanoLang · Canomorph Creative. Tüm hakları saklıdır.<br>İngilizce öğrenmek için çevrimdışı uygulama. Geliştirici: Canomorph Creative · <a href="https://canomorph.github.io">canomorph.github.io</a></div>
+<nav class="foot-links"><a href="ozellikler.html">Özellikler</a><a href="sss.html">SSS</a><a href="gizlilik.html">Gizlilik Politikası</a><a href="kosullar.html">Hüküm ve Kullanım Koşulları</a><a href="hakkinda.html">Hakkında</a><a href="iletisim.html">İletişim</a></nav>
 </div></footer>
 <script src="../assets/js/main.js"></script>
 </body>

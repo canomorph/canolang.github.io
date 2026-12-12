@@ -1,25 +1,20 @@
-// Dil tercihini hatırla
-document.querySelectorAll('[data-lang]').forEach(function (a) {
-  a.addEventListener('click', function () {
-    try { localStorage.setItem('canolang-lang', a.getAttribute('data-lang')); } catch (e) {}
-  });
-});
-
-// Mobil menü
-var btn = document.querySelector('.menu-btn');
-var menu = document.getElementById('menu');
-if (btn && menu) {
-  btn.addEventListener('click', function () {
-    var open = menu.classList.toggle('open');
-    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+// Dil seçici: seçilen dilin karşılık gelen sayfasına git ve tercihi hatırla
+var langSelect = document.querySelector('select.lang');
+if (langSelect) {
+  langSelect.addEventListener('change', function () {
+    try { localStorage.setItem('canolang-lang', langSelect.value); } catch (e) {}
+    location.href = langSelect.value === 'tr' ? langSelect.getAttribute('data-tr') : langSelect.getAttribute('data-en');
   });
 }
 
-// Android dışındaki indirme linkleri: href boş ya da "#" ise gizle.
-// Link eklenince otomatik görünür. Android (data-optional yok) her zaman görünür.
-document.querySelectorAll('a[data-optional]').forEach(function (a) {
-  var href = (a.getAttribute('href') || '').trim();
-  if (href === '' || href === '#') a.hidden = true;
+// Mobil: menü bağlantılarının alt satıra akması yeterli; ek JS gerekmez.
+
+// İndirme kartları (data-optional): içindeki bağlantı boş ya da "#" ise kartı gizle.
+// Gerçek bir adres girildiğinde kart otomatik görünür. Android kartında data-optional yok, her zaman görünür.
+document.querySelectorAll('[data-optional]').forEach(function (card) {
+  var a = card.querySelector('a[href]');
+  var href = a ? (a.getAttribute('href') || '').trim() : '';
+  if (href === '' || href === '#') card.hidden = true;
 });
 
 // Yıl
