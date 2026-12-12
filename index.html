@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CanoLang</title>
+<meta name="description" content="CanoLang: İngilizce çalışma uygulaması.">
+<link rel="icon" href="assets/img/icon.png">
+<script>
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('canolang-lang'); } catch (e) {}
+    var lang = saved || ((navigator.language || 'en').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en');
+    location.replace(lang + '/index.html');
+  })();
+</script>
+</head>
+<body>
+<p><a href="tr/index.html">Türkçe</a> · <a href="en/index.html">English</a></p>
+</body>
+</html>
