@@ -365,7 +365,7 @@ body:
       - tag: h3
         text: Platform
       - tag: p
-        text: Android 6.0+
+        text: Android 7.0 ve daha güncel sürümler
     - tag: div
       attrs:
         class: req-card
