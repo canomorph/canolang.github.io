@@ -134,6 +134,11 @@ main { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
   margin: 0 auto 11px;
   text-align: center;
 }
+/* Ana sayfa kısa açıklama: kart ızgarasıyla aynı genişlik, üst ve altta daha fazla boşluk */
+.hero .lead {
+  max-width: 100%;
+  margin: 28px auto 44px;
+}
 
 section { padding: 19px 0; }
 section h2 {
