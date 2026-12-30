@@ -1,0 +1,135 @@
+# Bu dosya bir sayfanın TÜRKÇE içeriğidir. Düzenleme notları için content/README.md dosyasına bakın.
+# text: satırındaki metin değiştirildiğinde İngilizce çevirisi otomatik üretilir.
+# tag: HTML etiketi, attrs: etiket özellikleri, text: metin, children: alt öğeler.
+key: privacy
+title: Gizlilik Politikası - CanoLang
+description: 'CanoLang gizlilik politikası: hangi verilerin cihazda tutulduğu, Google Play satın alma bilgisi ve KVKK haklarınız.'
+body:
+- tag: section
+  attrs:
+    class: page
+  children:
+  - tag: div
+    attrs:
+      class: legal
+    children:
+    - tag: h1
+      text: Gizlilik Politikası ve Aydınlatma Metni
+    - tag: p
+      attrs:
+        class: updated
+      text: 'Son güncelleme: Aralık 2026'
+    - tag: h2
+      text: Özet
+    - tag: p
+      text: CanoLang bir kullanıcı hesabı gerektirmez. Ad, e-posta, telefon, adres veya benzeri kişisel bilgilerinizi istemez ve toplamayız.
+    - tag: p
+      text: İlerlemeniz, ayarlarınız ve satın alma durumunuz yalnızca cihazınızda tutulur. Uygulamayı kaldırdığınızda bu veriler silinir.
+    - tag: p
+      text: Uygulama reklam, analitik, çökme raporlama veya takip hizmeti içermez; uygulama kendisi internet bağlantısı kullanmaz.
+    - tag: p
+      text: Bize ancak siz e-posta gönderdiğinizde ya da mağaza yorumu bıraktığınızda ulaşırsınız; yalnızca bu yazışmalardaki bilgileri işleriz.
+    - tag: p
+      text: Uygulamadaki sınav takvimi ve sınav bilgileri ÖSYM tarafından yapılan sınavlara aittir ve bilgilendirme amacıyla ÖSYM duyurularından elde edilen bilgilere bağlı olarak sunulur. CanoLang ile ÖSYM arasında ortaklık, iş birliği, sponsorluk veya resmi bağlantı yoktur.
+    - tag: h2
+      text: 1. Veri sorumlusu
+    - tag: p
+      text: 'KVKK uyarınca veri sorumlusu: Canomorph adıyla yayınlayan Caner Sönmez''dir.'
+    - tag: p
+      text: 'Yerleşim yeri: Toroslar, Mersin, Türkiye.'
+    - tag: p
+      text: 'Posta adresi: 33230, Toroslar, Mersin, Türkiye.'
+    - tag: p
+      text: 'E-posta: <a href="mailto:canomorph@outlook.com">canomorph@outlook.com</a>.'
+    - tag: h2
+      text: 2. Toplanmayan veriler
+    - tag: p
+      text: Kullanıcı hesabı, giriş bilgisi, ad, e-posta, telefon, adres, fotoğraf, konum, kişiler, kamera ve mikrofon verisi toplanmaz.
+    - tag: p
+      text: Uygulama içinde reklam, analitik, davranış takibi, çerez veya çökme raporlama kullanılmaz.
+    - tag: p
+      text: Uygulama, ağ üzerinden sunucuya veri göndermez ve sunucudan veri almaz; öğrenme içerikleri ve tüm kayıtlar cihazınızda işlenir.
+    - tag: p
+      text: Kişisel veri toplamadığımız için sunucumuzda veya bir hizmet sağlayıcıda ihlale konu olabilecek bir veri deposu bulunmamaktadır. Ticari elektronik ileti (reklam, tanıtım, kampanya e-postası veya SMS) göndermeyiz.
+    - tag: h2
+      text: 3. Cihazınızda tutulan veriler
+    - tag: p
+      text: İlerlemeniz, sınav sonuçlarınız, günlük hedefleriniz, uygulama ayarlarınız (tema, dil, seslendirme ve hedefler), oluşturduğunuz hatırlatıcılar ve premium durumunuz ile son doğrulama tarihi yalnızca cihazınızda saklanır.
+    - tag: p
+      text: Uygulamayı kaldırdığınızda bu veriler cihazınızdan silinir.
+    - tag: h2
+      text: 4. Yedek dosyası
+    - tag: p
+      text: “Verileri yedekle” ile oluşturduğunuz JSON dosyası ilerleme ve uygulama ayarlarınızı içerir; satın alma bilgisi bu dosyaya dahil edilmez.
+    - tag: p
+      text: Yedek dosyası cihazınızda ve sizin kontrolünüzdedir. Paylaşmadan önce içeriğini gözden geçirin; paylaşılan dosyaların güvenliğinden siz sorumlusunuz.
+    - tag: p
+      text: “Verileri geri yükle” mevcut ilerlemenizi yedekle birleştirir; “Sıfırlayıp geri yükle” mevcut ilerlemeyi ve ayarları silerek yerine yedeği koyar.
+    - tag: h2
+      text: 5. Satın alma ve doğrulama
+    - tag: p
+      text: CanoLang Premium, uygulamayı indirdiğiniz mağaza (Android için Google Play) üzerinden satın alınır ve mağaza hesabınıza bağlanır.
+    - tag: p
+      text: Ödeme, fatura, kart ve hesap bilgilerini mağaza işler; bu bilgilere erişmeyiz ve saklamayız. Satın alma, cayma ve iade işlemleri Google Play politikalarına tabidir.
+    - tag: p
+      text: Premium durumu, mağazanın satın alma kaydı sorgulanarak doğrulanır. Bu sorgu uygulamanın kendisi tarafından değil, mağaza uygulaması üzerinden yapılır. İnternet bağlantısı olmadığında son doğrulamadan itibaren 30 gün erişim açık kalır.
+    - tag: p
+      text: İade veya iptal edilen satın almalarda premium erişim bir sonraki doğrulamada kapanır; ilerleme kayıtlarınız silinmez.
+    - tag: h2
+      text: 6. Seslendirme
+    - tag: p
+      text: Seslendirme, cihazınızdaki metinden konuşma (TTS) motorunu kullanır. Metinler cihazınızda seslendirilir; motorun veri işleme koşulları motoru sağlayan üreticiye aittir.
+    - tag: h2
+      text: 7. Bildirimler ve izinler
+    - tag: p
+      text: Hatırlatıcılar için bildirim izni istenir; bildirimler cihazınızda yerel olarak oluşturulur ve dışarıya gönderilmez. İzni dilediğiniz zaman cihaz ayarlarından kapatabilirsiniz.
+    - tag: p
+      text: Uygulama konum, kişiler, kamera veya mikrofon izni istemez.
+    - tag: h2
+      text: 8. Amaçlar ve hukuki sebepler
+    - tag: p
+      text: 'Uygulamanın özelliklerini sunmak ve ilerlemenizi cihazınızda tutmak: KVKK m.5/2-c (sözleşmenin kurulması veya ifası).'
+    - tag: p
+      text: 'Satın almanızı mağaza üzerinden doğrulamak: KVKK m.5/2-c ve f (meşru menfaat).'
+    - tag: p
+      text: 'E-posta yazışmalarına yanıt vermek ve talebinizi çözmek: KVKK m.5/2-c ve f.'
+    - tag: h2
+      text: 9. Paylaşım ve yurt dışı aktarım
+    - tag: p
+      text: Kişisel verilerinizi üçüncü kişilerle paylaşmayız ve satmayız.
+    - tag: p
+      text: Satın alma işlemlerinde mağaza (Google Play) kendi gizlilik politikasına göre bağımsız olarak veri işleyebilir. E-posta yazışmaları geliştiricinin kendi e-posta hesabı üzerinden yürütülür; başka bir e-posta hizmeti kullanılmaz ve bu yazışmalar dışında hiçbir veri üçüncü kişilere aktarılmaz.
+    - tag: h2
+      text: 10. Saklama süreleri
+    - tag: p
+      text: Cihazınızdaki veriler, uygulamayı kaldırana kadar saklanır.
+    - tag: p
+      text: E-posta yazışmaları konu çözüldüğünde ve en geç 12 ay içinde silinir.
+    - tag: p
+      text: Mağaza yorumları, ilgili mağazanın kendi saklama politikasına tabidir.
+    - tag: h2
+      text: 11. Çocuklar ve yaş
+    - tag: p
+      text: Uygulama, sınavlara hazırlanan ya da İngilizce öğrenmek isteyen lise sonrası yetişkinler için geliştirilmiştir.
+    - tag: p
+      text: 18 yaşından küçük kullanıcıların uygulamayı velisinin gözetiminde kullanması önerilir. Bilerek çocuklardan kişisel veri toplamayız.
+    - tag: h2
+      text: 12. Güvenlik
+    - tag: p
+      text: Verileriniz cihazınızın güvenlik özellikleriyle korunur. Yedek dosyalarınızı güvenli bir yerde saklamanızı öneririz.
+    - tag: h2
+      text: 13. KVKK kapsamındaki haklarınız
+    - tag: p
+      text: 6698 sayılı KVKK'nın 11. maddesi kapsamında; kişisel verilerinizin işlenip işlenmediğini öğrenme, işlenmişse bilgi talep etme, düzeltilmesini ve silinmesini isteme hakkınız vardır.
+    - tag: p
+      text: Başvurularınızı <a href="mailto:canomorph@outlook.com">canomorph@outlook.com</a> adresine iletebilirsiniz. Başvurular KVKK'nın 13. maddesi uyarınca en geç otuz gün içinde yanıtlanır.
+    - tag: p
+      text: Satın alma ile ilgili talepler için Google Play veya ödeme yaptığınız banka ile iletişime geçin.
+    - tag: h2
+      text: 14. Politika değişiklikleri
+    - tag: p
+      text: Bu politika güncellenebilir ve güncel metin güncelleme tarihi ile birlikte bu sayfada yayımlanır.
+    - tag: h2
+      text: 15. İletişim
+    - tag: p
+      text: 'Sorular, öneriler ve hata bildirimleri için: <a href="mailto:canomorph@outlook.com">canomorph@outlook.com</a>. Geliştirici: Canomorph.'

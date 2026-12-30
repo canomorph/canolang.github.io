@@ -1,0 +1,6 @@
+# ELLE ÇEVİRİ (ÖNCELİKLİ). Türkçe metni birebir anahtar olarak yazıp İngilizce karşılığını verin.
+# Örnek:
+#   text:
+#     "Ücretsiz indir": "Download for free"
+text: {}
+links: {}

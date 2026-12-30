@@ -1,0 +1,55 @@
+# Bu dosya bir sayfanın TÜRKÇE içeriğidir. Düzenleme notları için content/README.md dosyasına bakın.
+# text: satırındaki metin değiştirildiğinde İngilizce çevirisi otomatik üretilir.
+# tag: HTML etiketi, attrs: etiket özellikleri, text: metin, children: alt öğeler.
+key: releases
+title: Sürüm Notları - CanoLang
+description: 'CanoLang sürüm notları: v1.0.0 resmi sürüm, v0.9.0 test sürümü.'
+body:
+- tag: section
+  attrs:
+    class: page
+  children:
+  - tag: div
+    attrs:
+      class: legal
+    children:
+    - tag: h1
+      text: Sürüm Notları
+    - tag: p
+      attrs:
+        class: lead
+      text: CanoLang'in sürüm geçmişi ve her sürümde neler değiştiği.
+    - tag: h2
+      text: v1.0.0 · Resmi sürüm (güncel)
+    - tag: p
+      text: CanoLang'in resmi duyurusu ile yayınlanan, tüm özelliklerin etkin olduğu sürüm.
+    - tag: ul
+      children:
+      - tag: li
+        text: <strong>CanoLang Premium satın alma:</strong> Tek seferlik satın alma Android cihazlarda Google Play üzerinden yapılır ve Google hesabınıza bağlanır. Yeniden yüklemede geri yüklenebilir.
+      - tag: li
+        text: <strong>Veri kontrolü:</strong> İlerlemenizi ve ayarlarınızı JSON dosyası olarak yedekleyebilir, dilediğiniz zaman geri yükleyebilirsiniz.
+      - tag: li
+        text: <strong>Kelime kartları:</strong> YDS, YÖKDİL ve çeşitli kelime listeleri. Öğren, kart, test, yazarak çalış ve doğru/yanlış modları.
+      - tag: li
+        text: <strong>Phrasal verbs:</strong> YDS, YÖKDİL ve Phrasal Verb listeleri. Öğren, kart, test, yazarak çalış ve doğru/yanlış modları.
+      - tag: li
+        text: <strong>Paragraf okuma:</strong> Sosyal, fen ve sağlık konularında basitten akademik seviyeye kadar çeşitli zorluklarda paragraflar.
+      - tag: li
+        text: <strong>Cümle çevirisi:</strong> Konu ve seviyeye göre yazarak çeviri.
+      - tag: li
+        text: <strong>Deneme sınavları:</strong> 40 soru, 90 dakika, 100 puan; çözüm sonrası açıklamalar.
+      - tag: li
+        text: <strong>Sınav takvimi ve hatırlatıcılar:</strong> Sınav tarihleri, günlük hedef, çalışma bildirimleri ve kelime hatırlatıcılar.
+      - tag: li
+        text: <strong>Arayüz Dili:</strong> Türkçe ve İngilizce.
+    - tag: h2
+      text: v0.9.0 · Test sürümü
+    - tag: p
+      text: CanoLang'in ilk kez duyurulan test sürümü.
+    - tag: ul
+      children:
+      - tag: li
+        text: Temel çalışma modları ve içerikler ilk kez denendi.
+      - tag: li
+        text: Satın alma ve veri kontrolü henüz tamamlanmadığı için bu sürümde verilerin bir kısmı eksik olabilir.

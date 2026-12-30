@@ -1,0 +1,107 @@
+# Bu dosya bir sayfanın TÜRKÇE içeriğidir. Düzenleme notları için content/README.md dosyasına bakın.
+# text: satırındaki metin değiştirildiğinde İngilizce çevirisi otomatik üretilir.
+# tag: HTML etiketi, attrs: etiket özellikleri, text: metin, children: alt öğeler.
+key: terms
+title: Kullanım Koşulları - CanoLang
+description: 'CanoLang kullanım koşulları: kapsam, Premium satın alma, sorumluluk sınırı ve uygulanacak hukuk.'
+body:
+- tag: section
+  attrs:
+    class: page
+  children:
+  - tag: div
+    attrs:
+      class: legal
+    children:
+    - tag: h1
+      text: Hüküm ve Kullanım Koşulları
+    - tag: p
+      attrs:
+        class: updated
+      text: 'Son güncelleme: Aralık 2026'
+    - tag: h2
+      text: 1. Taraflar ve kapsam
+    - tag: p
+      text: Bu kullanım koşulları CanoLang uygulamasının kullanımını düzenler. Uygulamayı Canomorph geliştirmekte ve yalnızca uygulamanın geliştirilmesinden sorumlu olmaktadır. Uygulama Google Play gibi mağazalar üzerinden indirilir; bu mağazaların kullanım koşulları da geçerlidir.
+    - tag: h2
+      text: 2. Hizmet sağlayıcı bilgileri
+    - tag: p
+      text: 'Hizmet sağlayıcı (uygulama geliştiricisi): Canomorph adıyla yayınlayan Caner Sönmez''dir ve gerçek kişi olarak faaliyet gösterir.'
+    - tag: p
+      text: 'Yerleşim yeri: Toroslar, Mersin, Türkiye. Posta adresi: 33230, Toroslar, Mersin, Türkiye. E-posta: <a href="mailto:canomorph@outlook.com">canomorph@outlook.com</a>.'
+    - tag: p
+      text: Uygulama içi satın alma ve ödeme işlemleri Google Play tarafından yürütülür.
+    - tag: p
+      text: Uygulama ticari elektronik ileti (reklam, tanıtım, kampanya e-postası veya SMS) göndermez.
+    - tag: h2
+      text: 3. Kabul ve değişiklik
+    - tag: p
+      text: Uygulamayı kullanarak bu koşulları kabul etmiş olursunuz. Koşullar güncellenebilir; güncel metin uygulama içinde ve web sayfasında yayımlanır.
+    - tag: h2
+      text: 4. Uygulamanın kapsamı
+    - tag: p
+      text: CanoLang; İngilizce öğrenmeye yönelik kelime, phrasal verb, paragraf, çeviri ve deneme içerikleri sunar. Hesap oluşturmanız gerekmez.
+    - tag: p
+      text: İçerikler eğitim amaçlıdır; resmi sınav kurumlarıyla bağlantısı yoktur ve sınav sonucu garanti edilmez.
+    - tag: p
+      text: Uygulamadaki YDS, YÖKDİL, e-YDS ve benzeri sınavlar ÖSYM tarafından yapılmaktadır. CanoLang ve Canomorph ile ÖSYM arasında ortaklık, iş birliği, sponsorluk veya resmi bağlantı yoktur; uygulama ÖSYM tarafından onaylanmamıştır.
+    - tag: p
+      text: Sınav tarihleri ve resmi bilgiler için osym.gov.tr esas alınmalıdır; uygulamadaki bilgiler güncelliğini yitirebilir.
+    - tag: h2
+      text: 5. Ücretsiz sürüm ve satın alma öncesi bilgilendirme
+    - tag: p
+      text: Ücretsiz sürümde sunulan içerik miktarları uygulama içinde belirtilir. CanoLang Premium’un kapsamı, fiyatı ve satın alma koşulları satın alma ekranında gösterilir; satın almadan önce bu bilgileri inceleyebilirsiniz.
+    - tag: h2
+      text: 6. Kullanım kuralları
+    - tag: p
+      text: Uygulamayı kişisel ve ticari olmayan amaçlarla kullanabilirsiniz. Uygulamayı tersine mühendislikle incelemeye, değiştirmeye, içeriklerini izinsiz kopyalayıp dağıtmaya, satın alma veya erişim korumalarını aşmaya ya da güvenliğini bozmaya çalışamazsınız.
+    - tag: h2
+      text: 7. Fikri mülkiyet
+    - tag: p
+      text: Uygulamanın kodu, tasarımı, marka unsurları ve özgün içerikleri Canomorph’a aittir. İzinsiz kullanımı, incelenmesi ve kopyalanması yasaktır.
+    - tag: h2
+      text: 8. CanoLang Premium satın alımı
+    - tag: p
+      text: CanoLang Premium, uygulama mağazasından yapılan tek seferlik bir satın almadır; abonelik, süre sınırı veya yenileme yoktur.
+    - tag: p
+      text: Satın alma uygulamayı indirdiğiniz mağaza (Android için Google Play) üzerinden yapılır ve mağaza hesabınıza bağlanır. Ödeme, fatura, iade ve satın almanın geri yüklenmesi mağazanın kuralları ile yürütülür.
+    - tag: p
+      text: Premium erişimi mağaza kaydıyla doğrulanır. İnternet bağlantısı yoksa son doğrulamadan itibaren 30 gün erişim açık kalır. İade veya iptal edilen satın almalarda erişim bir sonraki doğrulamada kapanır; ilerleme kayıtlarınız korunur.
+    - tag: p
+      text: CanoLang Premium dijital bir içeriktir ve satın alma ile hemen kullanıma açılır. Bu satın almaya ilişkin cayma ve iade işlemleri Google Play politikalarına göre gerçekleşir ve mevzuatta dijital içerikler için öngörülen istisnalar çerçevesinde değerlendirilir.
+    - tag: p
+      text: Ödeme, iade, hesap veya banka kaynaklı sorunlarda satın alımın yapıldığı mağaza ve ödemeyi yaptığınız banka ile iletişime geçin. Tüketicinin Korunması Hakkında Kanun (6502) kapsamındaki zorunlu haklarınız saklıdır.
+    - tag: h2
+      text: 9. Yedekleme ve geri yükleme
+    - tag: p
+      text: Yedek dosyası kullanıcı sorumluluğundadır; kişisel yedek dosyalarınızı üçüncü kişilerle paylaşmamanızı öneririz.
+    - tag: p
+      text: Yedekten geri yükleme satın alma durumunu değiştirmez. Satın almayı yeni cihazda geri yüklemek için Premium sayfasındaki “Satın alımları geri yükle” düğmesini kullanın.
+    - tag: h2
+      text: 10. Hatırlatıcılar ve bildirimler
+    - tag: p
+      text: Hatırlatıcılar cihazınızın bildirim sistemi üzerinden çalışır ve bildirim izni gerektirir. Pil optimizasyonu veya sistem kısıtlamaları nedeniyle bildirimler gecikebilir ya da gelmeyebilir.
+    - tag: h2
+      text: 11. Sorumluluk sınırı
+    - tag: p
+      text: Uygulama olduğu gibi sunulur. İçerikleri doğru tutmak için özen gösteririz; hataları bize bildirebilirsiniz.
+    - tag: p
+      text: Cihazınızda, işletim sisteminde, mağaza platformunda veya ödeme sisteminde yaşanan kesintilerden doğan zararlardan Canomorph sorumlu değildir. Türk Borçlar Kanunu ve 6502 sayılı Kanun’dan doğan zorunlu sorumluluklar saklıdır.
+    - tag: p
+      text: Sınav takvimi ve sınav kuralları ÖSYM’nin sorumluluğundadır; ÖSYM duyurularının uygulamada yayınlanması Canomorph sorumluluğundadır. Sınav tarihlerinde gecikmeler olabilir; resmi ÖSYM tarihleri referans alınmalıdır.
+    - tag: h2
+      text: 12. Yaş sınırı
+    - tag: p
+      text: 18 yaşından küçük kullanıcılar uygulamayı velisinin gözetiminde kullanmalıdır.
+    - tag: h2
+      text: 13. Değişiklik ve sonlandırma
+    - tag: p
+      text: Uygulamanın içeriklerini, özelliklerini veya kullanılabilirliğini değiştirebilir, ekleyebilir veya kaldırabiliriz. Uygulamayı dilediğiniz zaman kaldırabilirsiniz; bu durumda cihazınızdaki, yedeklenmemiş uygulama verileri silinir.
+    - tag: h2
+      text: 14. Uygulanacak hukuk ve yetkili merci
+    - tag: p
+      text: Bu koşullar Türkiye Cumhuriyeti kanunlarına tabidir. Tüketici işlemlerinde 6502 sayılı Kanun’un zorunlu hükümleri saklıdır; uyuşmazlıklarda tüketici hakem heyetleri ve tüketici mahkemeleri yetkilidir.
+    - tag: h2
+      text: 15. İletişim
+    - tag: p
+      text: 'Sorunlar, öneriler ve hata bildirimleri için: <a href="mailto:canomorph@outlook.com">canomorph@outlook.com</a> ya da mağaza yorumlarınız. Satın alma, ödeme ve iade işlemleri için satın alımı yaptığınız mağaza ve bankanızla iletişime geçin.'

@@ -1,0 +1,342 @@
+# OTOMATİK ÇEVİRİ ÖNBELLEĞİ. Betik tarafından yönetilir, elle düzenlemeyin.
+# Anahtar: Türkçe metin, değer: İngilizce karşılığı.
+text:
+  CanoLang: CanoLang
+  ? 'CanoLang: kelime kartları, phrasal verbs, paragraf okuma, cümle çevirisi ve deneme sınavlarıyla İngilizce çalışma uygulaması. Hesap gerektirmez, çevrimdışı çalışır.'
+  : 'CanoLang: an offline English study app with vocabulary cards, phrasal verbs, reading passages, sentence translation and practice exams'
+  İngilizce sınavlara hazırlık tek uygulamada: English exam study in one app
+  ? CanoLang; kelime kartları, phrasal verbs, paragraf okuma, cümle çevirisi ve deneme sınavlarıyla YDS, YÖKDİL ve YDT ve diğer ingilizce sınavlarına hazırlanmanıza yardımcı olur. Hesap gerektirmez, çevrimdışı çalışır. Ücretsiz sürümde sınırlı kelimeyi çalışabilirken, satın alma ile tüm verilere erişim sağlayabilirsiniz. Abonelik gerekmez, satın alma tek seferliktir.
+  : CanoLang helps you prepare for YDS, YÖKDİL and A1 with vocabulary cards, phrasal verbs, reading passages, sentence translation and practice exams. No account needed, works offline. When you can work limited word on free version, you can access all data with purchase. No subscription required, purchase is one time
+  <a class="btn btn-primary" href="#indir">Ücretsiz indir</a> <a class="btn" href="ozellikler.html">Özellikleri gör</a>: <a class="btn btn-primary" href="#download">Download free</a> <a class="btn" href="features.html">See features</a>
+  CanoLang Çalışma Türleri?: What's inside
+  Beş çalışma bölümü ve takip araçları tek yerde.: Five study sections and progress tools in one place.
+  Kelime kartları: Vocabulary Cards
+  YDS, YÖKDİL ve çeşitli kelime listeleri. Öğren, kart, test, yazarak çalış ve doğru/yanlış modları.: YDS, YOKDIL and various word lists. Learn, card, test, writing work and correct/burning modes.
+  Phrasal verbs: Phrasal verbs
+  YDS, YÖKDİL ve Phrasal Verb listeleri. Öğren, kart, test, yazarak çalış ve doğru/yanlış modları.: YDS, YOKDIL and Phrasal Verb lists. Learn, card, test, writing and true/false modes.
+  Paragraf okuma: Reading passages
+  Sosyal, fen ve sağlık konularında basitten akademik seviyeye kadar çeşitli zorluklarda paragraflar.: Paragraphs in various challenges from simple to academic level in social, science and health matters.
+  Cümle çevirisi: Sentence translation
+  Sosyal, fen ve sağlık konularında çeşitli zorluklarda cümleleri yazarak çevirin.: Translate sentences on social, science, and health topics at various difficulty levels.
+  Deneme sınavları: Practice exams
+  Kısaltılmış ÖSYM formatlı denemeler, 40 soru, 90 dakika, 100 puan. Çözüm sonrası açıklamalar.: 'Abbreviated ÖSYM-style practice tests: 40 questions, 90 minutes, 100 points. Explanations provided after the test.'
+  Sınav takvimi ve Hatırlatıcılar: Exam calendar
+  ? İngilizce sınav tarihlerini takip edin, sınav için hatırlatıcı kurun. Kelime hatırlatıcı ile kelime listelerinden kelime hatırlatma bildirimleri alın.
+  : Keep track of your English exam dates and set reminders for the exams. Use the vocabulary reminder feature to receive notifications about words from your vocabulary lists.
+  CanoLang ana sayfası: CanoLang home screen
+  Tek uygulama ile farklı çalışma türleri: Different types of study with a one app
+  ? CanoLang ana ekranında kelime kartları, phrasal verbs, paragraf okuma, cümle çevirisi ve deneme sınavları bir arada. Alt butonlar ile diğer sayfalara erişebilir, farklı çalışma türlerine tek sayfadan erişebilirsiniz.
+  : The CanoLang home screen brings vocabulary cards, phrasal verbs, reading passages, sentence translation and reminders together. See your progress at a glance and reach CanoLang Premium from here.
+  CanoLang kelime çalışma türleri: CanoLang word study modes
+  Kelime çalışma türleri: Ways to study words
+  ? Kelime listelerini <strong>Öğren</strong> modu ile kelime kartları, testler ve yazarak çalışma bir arada çalışabilir ya da bağımsız olarak istediğiniz çalışma türünde çalışabilirsiniz. <strong>Kelime Kartları</strong> ile kartı çevirerek kontrol edersiniz. <strong>Test</strong> ile çoktan seçmeli sorularla, <strong>Yazarak çalış</strong> ile anlamı yazarak hatırlama pratiğiyle ilerler. <strong>Doğru/Yanlış</strong> modunda kelime ve anlam eşleşmelerini değerlendirirsiniz.
+  : Study each word list in different ways. <strong>Learn</strong> reviews words with their meanings, and <strong>Cards</strong> lets you flip a card to check. <strong>Test</strong> uses multiple-choice questions, while <strong>Written answer</strong> asks you to type the meaning. <strong>True/False</strong> checks word and meaning pairs. Phrasal verb lists use the same modes.
+  CanoLang bildirimler ve hatırlatıcılar ekranı: CanoLang notifications and reminders screen
+  Bildirimler ve hatırlatıcılar: Notifications and reminders
+  ? <strong>Kelime hatırlatıcısı:</strong> Seçtiğiniz tekrar aralığına göre gün boyunca farklı kelimeleri bildirim olarak görürsünüz.
+  : <strong>Vocabulary reminders:</strong> Based on the repeat interval you choose, you receive different words as notifications throughout the day.
+  ? <strong>Günlük çalışma hatırlatıcısı:</strong> Her gün seçtiğiniz saatte kısa bir çalışma bildirimi gelir. İsterseniz gün içinde tekrarlanmasını da sağlayabilirsiniz.
+  : <strong>Daily study reminder:</strong> A short study notification arrives at the time you pick each day. You can also turn on repeats during the day.
+  <strong>Sınav hatırlatıcısı:</strong> Sınav takvimindeki bir sınav için hatırlatıcı oluşturabilirsiniz.: <strong>Exam reminders:</strong> Create a reminder for an exam in your exam calendar.
+  CanoLang sınav takvimi ekranı: CanoLang exam calendar screen
+  Sınav takvimi: Exam calendar
+  ? Yaklaşan YDS, YÖKDİL ve e-YDS gibi ÖSYM İngilizce sınavlarını görün. Her sınav için sınav tarihi, varsa başvuru başlangıç tarihi ve kalan gün sayısı listelenir. Sınavı takviminize ekleyebilir, sınav için hatırlatıcı kurabilirsiniz.
+  : See upcoming YDS, YÖKDİL and e-YDS exams in date order. Each exam lists its exam date, the application start date when available, and the days remaining. Add exams to your calendar and set reminders for them.
+  Ücretsiz ve Premium: Free and Premium
+  ? Ücretsiz sürümde veriler ve çalışmalar sınırlıdır. CanoLang Premium ile tüm içeriklere erişebilirsiniz. Tek seferlik ödeme, abonelik yok. Satın alma Google hesabınıza bağlanır; uygulamayı yeniden yüklediğinizde aynı hesapla geri yükleyebilirsiniz.
+  : The free version has limited data and study features. CanoLang Premium unlocks all content. One-time payment, no subscription. The purchase is linked to your Google account, so you can restore it on a reinstall.
+  Sık Sorulan Sorular: Frequently Asked Questions
+  Hesap oluşturmak gerekiyor mu?: Do I need an account?
+  Hayır. Hesap oluşturmanız gerekmez.: No. You don't need to create an account.
+  CanoLang reklamlı mı?: Where is my data stored?
+  Hayır. CanoLang'da reklam yoktur ancak ücretsiz sürümde çalışma verileri sınırlıdır.: Your progress, settings and reminders are stored only on your device. The app does not send your data to any server.
+  Verilerim nerede saklanıyor?: Can I use it without internet?
+  ? İlerlemeniz, ayarlarınız ve hatırlatıcılarınız kendi yedeklemeniz ile cihazınızda saklanır. Verileriniz hiçbir çevirimiçi bağlantıyla aktarılmaz. Verileriniz yedek dosyasından kendi geri yüklemeniz ile uygulamayı silip yükleseniz de tekrar kullanılabilir.
+  : Yes. CanoLang works offline.
+  İnternet olmadan kullanabilir miyim?: How do I back up my data?
+  Evet. CanoLang tamamen çevrimdışı çalışır. Yalnızda uygulamayı indirirken çevrimiçi bağlantı gerekir.: From the backup section in the app, you can save your progress and settings as a JSON file, and restore them whenever you like.
+  Verilerimi nasıl yedeklerim?: I bought Premium. What do I do on a new phone?
+  ? Uygulamanın yedekleme bölümünden ilerlemenizi ve ayarlarınızı JSON dosyası olarak kaydedebilir ve aynı sayfadan istediğinizde geri yükleyebilirsiniz.
+  : Install the app on your new phone and sign in with the same Google account. The purchase is linked to your Google account, so it can be restored.
+  Premium satın aldım. Yeni telefonumda ne yapmalıyım?: Is the purchase a subscription?
+  ? Uygulamayı yeni telefonunuza kurun ve Premium Satın Al butonu ile satın almayı geri yükleme butonu ile aynı uygulama mağazası hesabıyla giriş yaptığınız cihazınızda geri yükleyebilirsiniz.
+  : No. CanoLang Premium is a one-time purchase with no time limit and no renewal.
+  Satın alma abonelik mi?: Does the app contain ads?
+  Hayır. CanoLang Premium tek seferlik bir satın almadır, süre sınırı yoktur ve yenileme gerektirmez.: No. CanoLang has no ads.
+  Hatırlatıcılar gelmiyor, ne yapabilirim?: Reminders are not showing. What can I do?
+  ? Uygulama için bildirim iznini açtığınızdan emin olun. Pil optimizasyonu ya da sistem kısıtlamaları bildirimleri geciktirebilir veya engelleyebilir.
+  : Make sure notification permission is allowed for the app. Battery optimization or system restrictions can delay or block notifications.
+  Hangi diller destekleniyor?: Which languages are supported?
+  Uygulama Türkçe ve İngilizce olarak kullanılabilir.: The app is available in Turkish and English.
+  Hangi platformlar destekleniyor?: Which platforms are supported?
+  Şu an yalnızca Android sürümü yayında. Windows, iOS, Mac ve Web sürümleri planlanmaktadır.: Currently only the Android version is published. iOS and desktop versions may be planned for the future.
+  Sınav sonucumu garanti eder mi?: Does the app guarantee exam results?
+  Hayır. İçerikler eğitim amaçlıdır, resmi sınav kurumlarıyla bağlantısı yoktur ve sınav sonucu garanti edilmez.: No. The content is for study purposes only, is not affiliated with official exam bodies, and does not guarantee any exam result.
+  Bir hata buldum, nasıl bildirebilirim?: I found a bug. How can I report it?
+  İletişim sayfasındaki e-posta adresine yazabilirsiniz.: You can write to the email address on the Contact page.
+  İndir: Download
+  Android için İndir: Android
+  <a class="store-badge" href="#"><img src="../assets/img/badges/google-play-tr.png" alt="Hemen İndirin - Google Play"></a>: <a class="store-badge" href="#"><img src="../assets/img/badges/google-play-en.png" alt="Get it on Google Play" width="300" height="89"></a>
+  Windows: Windows
+  Windows için indir: Download for Windows
+  macOS: macOS
+  macOS için indir: Download for macOS
+  iOS: iOS
+  iOS için indir: Download for iOS
+  Web: Web
+  Web için indir: Download for Web
+  Linux: Linux
+  Linux için indir: Download for Linux
+  Gereksinimler: Requirements
+  Platform: Platform
+  Android 6.0+: Android 6.0+
+  Hesap: Account
+  Gerekmez, satın alma bağlı uygulama mağazası hesabında tutulur ve o hesap ile geri yüklenebilir. CanoLang'dan bağımsızdır.: You don't need to create an account; your purchase is stored in your app store account and can be restored using that account. It is independent of CanoLang.
+  Senkronizasyon: Sync
+  Otomatik senkronizasyon yoktur. Çevrimdışı çalışır ve manuel olarak lokal yedekleme yapılır.: There is no automatic synchronization. It operates offline, and local backups are performed manually.
+  Özellikler: Features
+  Sürüm Notları: Release Notes
+  Gizlilik Politikası: Privacy Policy
+  Kullanım Koşulları: Terms of Use
+  Hakkında: About
+  İletişim: Contact
+  © <span class="year"></span> CanoLang · Tüm hakları saklıdır.: © <span class="year"></span> CanoLang · All rights reserved.
+  Özellikler - CanoLang: Features - CanoLang
+  CanoLang özellikleri: CanoLang features
+  CanoLang uygulamasının tüm çalışma özellikleri, bölümleri ve araçları: All study features, sections, and tools of the CanoLang app
+  YDS, YÖKDİL gibi farklı kategorilerde kelime çalışma listeleri: Vocabulary study lists for different categories such as YDS and YÖKDİL
+  Öğren: Learn
+  Kelimeleri aynı anda farklı modlarda çalışarak öğrenin: Learn words by studying them in different modes at the same time
+  Kart: Cards
+  Flaş kartları inceleyerek kelimelere çalışın: Study words by reviewing flashcards
+  Test: Test
+  Çoktan seçmeli sorularla kelime bilginizi test edin: Test your vocabulary with multiple-choice questions
+  Yazarak çalış: Written answer
+  Anlamı yazarak kelimeleri hatırlama pratiği yapın: Practice remembering words by writing their meanings
+  Doğru/Yanlış: True/False
+  Kelime ve anlam eşleşmelerini bilip bilmediğinizi öğrenin: Find out if you know the word and meaning matches
+  İlerleme Takibi: Progress Tracking
+  Öğrenme durumunuzu takip edin: Track your learning progress
+  YDS, YÖKDİL gibi farklı kategorilerde phrasal verb listeleri: Lists of phrasal verbs in different categories, such as for the YDS and YÖKDİL exams
+  Phrasal verbleri aynı anda farklı modlarda çalışarak öğrenin: Learn phrasal verbs by studying them in different modes at the same time
+  Flaş kartları inceleyerek phrasal verblere çalışın: Study phrasal verbs by reviewing flashcards
+  Çoktan seçmeli sorularla phrasal verb bilginizi test edin: Test your phrasal verb info with multiple-choice questions
+  Anlamları yazarak phrasal verbleri hatırlama pratiği yapın: Practice remembering phrasal verbs by writing their meanings
+  Phrasal verb ve anlam eşleşmelerini bilip bilmediğinizi öğrenin: Find out if you know the phrasal verb and meaning matches
+  Sosyal, Fen ve Sağlık kategorilerde paragraf okuma çalışmaları yapın: Texts on social, science and health topics, sorted from A1 to C2.
+  Konu ve seviyeye göre cümleleri yazarak çevirin; doğru çeviriyle karşılaştırın.: Translate sentences by topic and level, then compare with the correct translation.
+  Gerçek sınav soru tipleri ile kısaltılmış denemeler çözün: Take shortened practice tests with real exam question types
+  Sorular: Questions
+  40 soruluk denemeler, kelimeden gramere ve paragraflara kadar çeşitli konularda düzenlenmiştir: The 40-question practice tests cover a range of topics, from vocabulary to grammar and paragraphs
+  Süre: Time
+  40 soruluk YDS'nin yarı uzunluğunda bir sınavı 90 dakika içinde çözün: Complete a 40-question exam, half the length of the YDS, in 90 minutes
+  Puan: Points
+  Doğru cevapların hesaplaması ile puanınız 100 üzerinden hesaplanır: Your score is calculated out of 100 based on the number of correct answers
+  Sınav takvimi, ilerleme ve hatırlatıcılar: Exam calendar, progress and reminders
+  Yaklaşan ve başvuru dönemindeki sınavları takip edin, sınavı takviminize ekleyin.: Follow upcoming exams and application periods, and add exams to your calendar
+  'Modül başına günlük hedef belirleyin (varsayılan: modül başına 5, toplam 20).': 'Set a daily goal for each module (default: 5 per module, 20 in total)'
+  Tek seferlik veya günlük çalışma hatırlatıcıları kurun. Sessiz saatler varsayılan olarak 23:00–08:00.: Create one-time or daily study reminders. Quiet hours default to 23:00–08:00
+  İlerlemenizi ve ayarlarınızı yedekleyin, dilediğinizde geri yükleyin.: Back up your progress and settings and restore them whenever you need
+  Sürüm Notları - CanoLang: Release Notes - CanoLang
+  'CanoLang sürüm notları: v1.0.0 resmi sürüm, v0.9.0 test sürümü.': 'CanoLang release notes: v1.0.0 official release, v0.9.0 test version.'
+  CanoLang'in sürüm geçmişi ve her sürümde neler değiştiği.: CanoLang's version history and what changed in each release.
+  v1.0.0 · Resmi sürüm (güncel): v1.0.0 · Official release (current)
+  CanoLang'in resmi duyurusu ile yayınlanan, tüm özelliklerin etkin olduğu sürüm.: The official release of CanoLang, with all features enabled.
+  ? <strong>CanoLang Premium satın alma:</strong> Tek seferlik satın alma Android cihazlarda Google Play üzerinden yapılır ve Google hesabınıza bağlanır. Yeniden yüklemede geri yüklenebilir.
+  : <strong>CanoLang Premium purchase:</strong> The one-time purchase is made through Google Play and linked to your Google account. It can be restored on reinstall.
+  ? <strong>Veri kontrolü:</strong> İlerlemenizi ve ayarlarınızı JSON dosyası olarak yedekleyebilir, dilediğiniz zaman geri yükleyebilirsiniz.
+  : <strong>Data control:</strong> Back up your progress and settings and restore them whenever you like.
+  ? <strong>Kelime kartları:</strong> YDS, YÖKDİL ve çeşitli kelime listeleri. Öğren, kart, test, yazarak çalış ve doğru/yanlış modları.
+  : <strong>Vocabulary cards:</strong> YDS, YOKDIL and various word lists. Learn, card, test, writing work and correct/burning modes.
+  ? <strong>Phrasal verbs:</strong> YDS, YÖKDİL ve Phrasal Verb listeleri. Öğren, kart, test, yazarak çalış ve doğru/yanlış modları.
+  : <strong>Phrasal verbs:</strong> YDS, YOKDIL and Phrasal Verb lists. Learn, card, test, writing and true/false modes.
+  ? <strong>Paragraf okuma:</strong> Sosyal, fen ve sağlık konularında basitten akademik seviyeye kadar çeşitli zorluklarda paragraflar.
+  : <strong>Reading passages:</strong> Paragraphs in various challenges from simple to academic level in social, science and health matters.
+  <strong>Cümle çevirisi:</strong> Konu ve seviyeye göre yazarak çeviri.: <strong>Sentence translation:</strong> Written translation on social, science, and health topics at various difficulty levels.
+  <strong>Deneme sınavları:</strong> 40 soru, 90 dakika, 100 puan; çözüm sonrası açıklamalar.: <strong>Practice exams:</strong> 40 questions, 90 minutes, 100 points, with explanations after each test.
+  ? <strong>Sınav takvimi ve hatırlatıcılar:</strong> Sınav tarihleri, günlük hedef, çalışma bildirimleri ve kelime hatırlatıcılar.
+  : <strong>Exam calendar and reminders:</strong> Exam dates, daily goals and study notifications.
+  <strong>Arayüz Dili:</strong> Türkçe ve İngilizce.: <strong>UI Languages:</strong> Turkish and English
+  v0.9.0 · Test sürümü: v0.9.0 · Test version
+  CanoLang'in ilk kez duyurulan test sürümü.: The test version of CanoLang, first announced to users.
+  Temel çalışma modları ve içerikler ilk kez denendi.: Core study modes and content were tried out for the first time.
+  Satın alma ve veri kontrolü henüz tamamlanmadığı için bu sürümde verilerin bir kısmı eksik olabilir.: Purchases and data control were not finished in this version, so some data may be missing.
+  Gizlilik Politikası - CanoLang: Privacy Policy - CanoLang
+  'CanoLang gizlilik politikası: hangi verilerin cihazda tutulduğu, Google Play satın alma bilgisi ve KVKK haklarınız.': 'CanoLang privacy policy: what data stays on your device, Google Play purchase information and your data rights.'
+  Gizlilik Politikası ve Aydınlatma Metni: Privacy Policy
+  'Son güncelleme: Aralık 2026': 'Last updated: December 2026'
+  Özet: Summary
+  ? CanoLang bir kullanıcı hesabı gerektirmez. Ad, e-posta, telefon, adres veya benzeri kişisel bilgilerinizi istemez ve toplamayız.
+  : CanoLang does not require a user account. We do not ask for or collect your name, e-mail, phone number, address or similar personal information.
+  ? İlerlemeniz, ayarlarınız ve satın alma durumunuz yalnızca cihazınızda tutulur. Uygulamayı kaldırdığınızda bu veriler silinir.
+  : Your progress, settings and purchase status are kept only on your device. Uninstalling the app deletes this data.
+  Uygulama reklam, analitik, çökme raporlama veya takip hizmeti içermez; uygulama kendisi internet bağlantısı kullanmaz.: The app contains no advertising, analytics, crash reporting or tracking, and the app itself does not use an internet connection.
+  ? Bize ancak siz e-posta gönderdiğinizde ya da mağaza yorumu bıraktığınızda ulaşırsınız; yalnızca bu yazışmalardaki bilgileri işleriz.
+  : We hear from you only if you send us an e-mail or leave a store review; we process only the information in that correspondence.
+  ? Uygulamadaki sınav takvimi ve sınav bilgileri ÖSYM tarafından yapılan sınavlara aittir ve bilgilendirme amacıyla ÖSYM duyurularından elde edilen bilgilere bağlı olarak sunulur. CanoLang ile ÖSYM arasında ortaklık, iş birliği, sponsorluk veya resmi bağlantı yoktur.
+  : The exam calendar and exam information in the app belong to exams held by ÖSYM and are provided for information purposes, based on information obtained from ÖSYM announcements. There is no partnership, collaboration, sponsorship or official connection between CanoLang and ÖSYM.
+  1. Veri sorumlusu: 1. Data controller
+  'KVKK uyarınca veri sorumlusu: Canomorph adıyla yayınlayan Caner Sönmez''dir.': The data controller is Caner Sonmez, who publishes CanoLang as Canomorph, an individual developer.
+  'Yerleşim yeri: Toroslar, Mersin, Türkiye.': 'Place: Toroslar, Mersin, Turkiye.'
+  'Posta adresi: 33230, Toroslar, Mersin, Türkiye.': 'Postal address: 33230, Toroslar, Mersin, Turkiye.'
+  'E-posta: <a href="mailto:canomorph@outlook.com">canomorph@outlook.com</a>.': 'E-mail: <a href="mailto:canomorph@outlook.com">canomorph@outlook.com</a>.'
+  2. Toplanmayan veriler: 2. Data we do not collect
+  ? Kullanıcı hesabı, giriş bilgisi, ad, e-posta, telefon, adres, fotoğraf, konum, kişiler, kamera ve mikrofon verisi toplanmaz.
+  : We do not collect a user account, sign-in details, name, e-mail, phone number, address, photo, location, contacts, camera or microphone data.
+  Uygulama içinde reklam, analitik, davranış takibi, çerez veya çökme raporlama kullanılmaz.: The app does not use advertising, analytics, behavior tracking, cookies or crash reporting.
+  ? Uygulama, ağ üzerinden sunucuya veri göndermez ve sunucudan veri almaz; öğrenme içerikleri ve tüm kayıtlar cihazınızda işlenir.
+  : The app does not send data to any server or receive data from one; your learning content and all records are on your device.
+  ? Kişisel veri toplamadığımız için sunucumuzda veya bir hizmet sağlayıcıda ihlale konu olabilecek bir veri deposu bulunmamaktadır. Ticari elektronik ileti (reklam, tanıtım, kampanya e-postası veya SMS) göndermeyiz.
+  : Because we collect no personal data, there is no data store held by us or by any service provider that could be breached. We do not send commercial electronic messages (advertising, promotional e-mails or SMS).
+  3. Cihazınızda tutulan veriler: 3. Data kept on your device
+  ? İlerlemeniz, sınav sonuçlarınız, günlük hedefleriniz, uygulama ayarlarınız (tema, dil, seslendirme ve hedefler), oluşturduğunuz hatırlatıcılar ve premium durumunuz ile son doğrulama tarihi yalnızca cihazınızda saklanır.
+  : Your progress, exam results, daily goals, settings (theme, language, read-aloud and goals), reminders you create, premium status and the date of the last store verification are kept only on your device.
+  Uygulamayı kaldırdığınızda bu veriler cihazınızdan silinir.: Uninstalling the app deletes this data from your device.
+  4. Yedek dosyası: 4. Backup file
+  ? “Verileri yedekle” ile oluşturduğunuz JSON dosyası ilerleme ve uygulama ayarlarınızı içerir; satın alma bilgisi bu dosyaya dahil edilmez.
+  : The JSON file created with “Back up data” contains your progress and settings; purchase information is not included.
+  ? Yedek dosyası cihazınızda ve sizin kontrolünüzdedir. Paylaşmadan önce içeriğini gözden geçirin; paylaşılan dosyaların güvenliğinden siz sorumlusunuz.
+  : The backup file is on your device and under your control. Check its contents before sharing it; you are responsible for files you share.
+  ? “Verileri geri yükle” mevcut ilerlemenizi yedekle birleştirir; “Sıfırlayıp geri yükle” mevcut ilerlemeyi ve ayarları silerek yerine yedeği koyar.
+  : “Restore data” merges the backup with your current progress; “Reset and restore” deletes your current progress and settings and replaces them with the backup.
+  5. Satın alma ve doğrulama: 5. Purchase and verification
+  ? CanoLang Premium, uygulamayı indirdiğiniz mağaza (Android için Google Play) üzerinden satın alınır ve mağaza hesabınıza bağlanır.
+  : CanoLang Premium is bought through the app store where you downloaded the app (Google Play on Android) and is linked to your store account.
+  ? Ödeme, fatura, kart ve hesap bilgilerini mağaza işler; bu bilgilere erişmeyiz ve saklamayız. Satın alma, cayma ve iade işlemleri Google Play politikalarına tabidir.
+  : The store processes payment, invoice and account details. We do not access or keep them. Purchase, withdrawal and refund operations are subject to Google Play’s policies.
+  ? Premium durumu, mağazanın satın alma kaydı sorgulanarak doğrulanır. Bu sorgu uygulamanın kendisi tarafından değil, mağaza uygulaması üzerinden yapılır. İnternet bağlantısı olmadığında son doğrulamadan itibaren 30 gün erişim açık kalır.
+  : Premium status is verified by querying your store purchase record through the store’s app, not by the CanoLang app itself. When there is no internet connection, access stays open for 30 days after the last verification.
+  İade veya iptal edilen satın almalarda premium erişim bir sonraki doğrulamada kapanır; ilerleme kayıtlarınız silinmez.: If a purchase is refunded or cancelled, premium access closes at the next verification; your progress records are not deleted.
+  6. Seslendirme: 6. Read-aloud
+  ? Seslendirme, cihazınızdaki metinden konuşma (TTS) motorunu kullanır. Metinler cihazınızda seslendirilir; motorun veri işleme koşulları motoru sağlayan üreticiye aittir.
+  : Read-aloud uses the text-to-speech (TTS) engine on your device. Text is read aloud on your device; the data processing terms of the engine belong to the manufacturer that provides it.
+  7. Bildirimler ve izinler: 7. Notifications and permissions
+  ? Hatırlatıcılar için bildirim izni istenir; bildirimler cihazınızda yerel olarak oluşturulur ve dışarıya gönderilmez. İzni dilediğiniz zaman cihaz ayarlarından kapatabilirsiniz.
+  : Notification permission is requested for reminders. Notifications are created locally on your device and are not sent anywhere. You can turn them off at any time in your device settings.
+  Uygulama konum, kişiler, kamera veya mikrofon izni istemez.: The app does not request location, contacts, camera or microphone permission.
+  8. Amaçlar ve hukuki sebepler: 8. Purposes and legal bases
+  'Uygulamanın özelliklerini sunmak ve ilerlemenizi cihazınızda tutmak: KVKK m.5/2-c (sözleşmenin kurulması veya ifası).': 'Providing app features and keeping your progress on your device: performance of a contract (KVKK Art. 5(2)(c)).'
+  'Satın almanızı mağaza üzerinden doğrulamak: KVKK m.5/2-c ve f (meşru menfaat).': 'Verifying your purchase through the store: Art. 5(2)(c) and (f), legitimate interest.'
+  'E-posta yazışmalarına yanıt vermek ve talebinizi çözmek: KVKK m.5/2-c ve f.': 'Replying to e-mails and resolving your request: Art. 5(2)(c) and (f).'
+  9. Paylaşım ve yurt dışı aktarım: 9. Sharing and international transfers
+  Kişisel verilerinizi üçüncü kişilerle paylaşmayız ve satmayız.: We do not share or sell your personal data to third parties.
+  ? Satın alma işlemlerinde mağaza (Google Play) kendi gizlilik politikasına göre bağımsız olarak veri işleyebilir. E-posta yazışmaları geliştiricinin kendi e-posta hesabı üzerinden yürütülür; başka bir e-posta hizmeti kullanılmaz ve bu yazışmalar dışında hiçbir veri üçüncü kişilere aktarılmaz.
+  : For purchases, the store (Google Play) may process data independently under its own privacy policy. E-mail correspondence is carried out through the developer’s own e-mail account; no other e-mail service is used and no data is transferred to third parties outside these correspondences.
+  10. Saklama süreleri: 10. Retention
+  Cihazınızdaki veriler, uygulamayı kaldırana kadar saklanır.: Data on your device is kept until you uninstall the app.
+  E-posta yazışmaları konu çözüldüğünde ve en geç 12 ay içinde silinir.: E-mail correspondence is deleted once the matter is resolved and in any case within 12 months.
+  Mağaza yorumları, ilgili mağazanın kendi saklama politikasına tabidir.: Store reviews are governed by the retention policy of that store.
+  11. Çocuklar ve yaş: 11. Children and age
+  Uygulama, sınavlara hazırlanan ya da İngilizce öğrenmek isteyen lise sonrası yetişkinler için geliştirilmiştir.: The app is designed for adults after high school who prepare for exams or want to learn English.
+  ? 18 yaşından küçük kullanıcıların uygulamayı velisinin gözetiminde kullanması önerilir. Bilerek çocuklardan kişisel veri toplamayız.
+  : Users under 18 should use the app under parental supervision. We do not knowingly collect personal data from children.
+  12. Güvenlik: 12. Security
+  Verileriniz cihazınızın güvenlik özellikleriyle korunur. Yedek dosyalarınızı güvenli bir yerde saklamanızı öneririz.: Your data is protected by your device’s security features. We recommend keeping backup files in a safe place.
+  13. KVKK kapsamındaki haklarınız: 13. Your rights under KVKK
+  ? 6698 sayılı KVKK'nın 11. maddesi kapsamında; kişisel verilerinizin işlenip işlenmediğini öğrenme, işlenmişse bilgi talep etme, düzeltilmesini ve silinmesini isteme hakkınız vardır.
+  : Under Article 11 of KVKK you have the right to learn whether your personal data is processed, to request information if it is, and to request correction or deletion.
+  ? Başvurularınızı <a href="mailto:canomorph@outlook.com">canomorph@outlook.com</a> adresine iletebilirsiniz. Başvurular KVKK'nın 13. maddesi uyarınca en geç otuz gün içinde yanıtlanır.
+  : Send your requests to <a href="mailto:canomorph@outlook.com">canomorph@outlook.com</a>. They will be answered within thirty days under Article 13 of KVKK.
+  Satın alma ile ilgili talepler için Google Play veya ödeme yaptığınız banka ile iletişime geçin.: For purchase-related requests, contact Google Play or the bank you paid with.
+  14. Politika değişiklikleri: 14. Policy changes
+  Bu politika güncellenebilir ve güncel metin güncelleme tarihi ile birlikte bu sayfada yayımlanır.: This policy may be updated; the current text is published on this page and important changes are announced within the app.
+  15. İletişim: 15. Contact
+  ? 'Sorular, öneriler ve hata bildirimleri için: <a href="mailto:canomorph@outlook.com">canomorph@outlook.com</a>. Geliştirici: Canomorph.'
+  : 'For questions, suggestions and bug reports: <a href="mailto:canomorph@outlook.com">canomorph@outlook.com</a>. Developer: Canomorph.'
+  Kullanım Koşulları - CanoLang: Terms of Use - CanoLang
+  'CanoLang kullanım koşulları: kapsam, Premium satın alma, sorumluluk sınırı ve uygulanacak hukuk.': 'CanoLang terms of use: scope, Premium purchase, limitation of liability and governing law.'
+  Hüküm ve Kullanım Koşulları: Terms of Use
+  1. Taraflar ve kapsam: 1. Parties and scope
+  ? Bu kullanım koşulları CanoLang uygulamasının kullanımını düzenler. Uygulamayı Canomorph geliştirmekte ve yalnızca uygulamanın geliştirilmesinden sorumlu olmaktadır. Uygulama Google Play gibi mağazalar üzerinden indirilir; bu mağazaların kullanım koşulları da geçerlidir.
+  : These terms of use govern the use of the CanoLang app. The app is developed by Canomorph, which is responsible only for developing the app. The app is downloaded through stores such as Google Play, and those stores’ terms also apply.
+  2. Hizmet sağlayıcı bilgileri: 2. Service provider information
+  ? 'Hizmet sağlayıcı (uygulama geliştiricisi): Canomorph adıyla yayınlayan Caner Sönmez''dir ve gerçek kişi olarak faaliyet gösterir.'
+  : 'Service provider (app developer): Caner Sonmez, who publishes CanoLang as Canomorph, an individual developer.'
+  ? 'Yerleşim yeri: Toroslar, Mersin, Türkiye. Posta adresi: 33230, Toroslar, Mersin, Türkiye. E-posta: <a href="mailto:canomorph@outlook.com">canomorph@outlook.com</a>.'
+  : 'Place of residence: Toroslar, Mersin, Turkiye. Postal address: 33230, Toroslar, Mersin, Turkiye. Email: <a href="mailto:canomorph@outlook.com">canomorph@outlook.com</a>.'
+  Uygulama içi satın alma ve ödeme işlemleri Google Play tarafından yürütülür.: In-app purchases and payments are processed by Google Play.
+  Uygulama ticari elektronik ileti (reklam, tanıtım, kampanya e-postası veya SMS) göndermez.: The app does not send commercial electronic messages.
+  3. Kabul ve değişiklik: 3. Acceptance and changes
+  ? Uygulamayı kullanarak bu koşulları kabul etmiş olursunuz. Koşullar güncellenebilir; güncel metin uygulama içinde ve web sayfasında yayımlanır.
+  : By using the app you accept these terms. The terms may be updated; the current text is published within the app and on the web page.
+  4. Uygulamanın kapsamı: 4. Scope of the app
+  ? CanoLang; İngilizce öğrenmeye yönelik kelime, phrasal verb, paragraf, çeviri ve deneme içerikleri sunar. Hesap oluşturmanız gerekmez.
+  : CanoLang offers word, phrasal verb, passage, translation and exam content for learning English. No account is required.
+  İçerikler eğitim amaçlıdır; resmi sınav kurumlarıyla bağlantısı yoktur ve sınav sonucu garanti edilmez.: The content is for educational purposes only; it is not affiliated with official examination bodies and exam results are not guaranteed.
+  ? Uygulamadaki YDS, YÖKDİL, e-YDS ve benzeri sınavlar ÖSYM tarafından yapılmaktadır. CanoLang ve Canomorph ile ÖSYM arasında ortaklık, iş birliği, sponsorluk veya resmi bağlantı yoktur; uygulama ÖSYM tarafından onaylanmamıştır.
+  : YDS, YÖKDİL, e-YDS and similar exams are held by ÖSYM. There is no partnership, collaboration, sponsorship or official connection between CanoLang or Canomorph and ÖSYM, and the app is not approved by ÖSYM.
+  Sınav tarihleri ve resmi bilgiler için osym.gov.tr esas alınmalıdır; uygulamadaki bilgiler güncelliğini yitirebilir.: For exam dates and official information, osym.gov.tr should be used; information in the app may become outdated.
+  5. Ücretsiz sürüm ve satın alma öncesi bilgilendirme: 5. Free version and pre-purchase information
+  ? Ücretsiz sürümde sunulan içerik miktarları uygulama içinde belirtilir. CanoLang Premium’un kapsamı, fiyatı ve satın alma koşulları satın alma ekranında gösterilir; satın almadan önce bu bilgileri inceleyebilirsiniz.
+  : The amount of content in the free version is stated within the app. The scope, price and purchase conditions of CanoLang Premium are shown on the purchase screen; you can review them before buying.
+  6. Kullanım kuralları: 6. Rules of use
+  ? Uygulamayı kişisel ve ticari olmayan amaçlarla kullanabilirsiniz. Uygulamayı tersine mühendislikle incelemeye, değiştirmeye, içeriklerini izinsiz kopyalayıp dağıtmaya, satın alma veya erişim korumalarını aşmaya ya da güvenliğini bozmaya çalışamazsınız.
+  : You may use the app for personal and non-commercial purposes. You may not reverse engineer, modify, copy or distribute its content without permission, bypass purchase or access protections, or attempt to break its security.
+  7. Fikri mülkiyet: 7. Intellectual property
+  ? Uygulamanın kodu, tasarımı, marka unsurları ve özgün içerikleri Canomorph’a aittir. İzinsiz kullanımı, incelenmesi ve kopyalanması yasaktır.
+  : The app’s code, design, brand elements and original content belong to Canomorph. Unauthorized use, inspection and copying are prohibited.
+  8. CanoLang Premium satın alımı: 8. CanoLang Premium purchase
+  ? CanoLang Premium, uygulama mağazasından yapılan tek seferlik bir satın almadır; abonelik, süre sınırı veya yenileme yoktur.
+  : CanoLang Premium is a one-time purchase made through app stores and is valid for life. There is no subscription, time limit or renewal.
+  ? Satın alma uygulamayı indirdiğiniz mağaza (Android için Google Play) üzerinden yapılır ve mağaza hesabınıza bağlanır. Ödeme, fatura, iade ve satın almanın geri yüklenmesi mağazanın kuralları ile yürütülür.
+  : The purchase is made through the store from which you downloaded the app (Google Play on Android) and is linked to your store account. Payment, invoice, refund and restore operations are handled under the store’s rules.
+  ? Premium erişimi mağaza kaydıyla doğrulanır. İnternet bağlantısı yoksa son doğrulamadan itibaren 30 gün erişim açık kalır. İade veya iptal edilen satın almalarda erişim bir sonraki doğrulamada kapanır; ilerleme kayıtlarınız korunur.
+  : Premium access is verified against your store purchase record. Without an internet connection, access stays open for 30 days after the last verification. For refunded or cancelled purchases, access closes at the next verification; your progress records are kept.
+  ? CanoLang Premium dijital bir içeriktir ve satın alma ile hemen kullanıma açılır. Bu satın almaya ilişkin cayma ve iade işlemleri Google Play politikalarına göre gerçekleşir ve mevzuatta dijital içerikler için öngörülen istisnalar çerçevesinde değerlendirilir.
+  : CanoLang Premium is digital content delivered immediately upon purchase. Withdrawal and refund matters for this purchase are subject to Google Play’s policies and to the exceptions provided for digital content under the applicable law.
+  ? Ödeme, iade, hesap veya banka kaynaklı sorunlarda satın alımın yapıldığı mağaza ve ödemeyi yaptığınız banka ile iletişime geçin. Tüketicinin Korunması Hakkında Kanun (6502) kapsamındaki zorunlu haklarınız saklıdır.
+  : For payment, refund, account or bank issues, contact the store where you made the purchase and your bank. Mandatory rights under the Consumer Protection Law (No. 6502) are reserved.
+  9. Yedekleme ve geri yükleme: 9. Backup and restore
+  Yedek dosyası kullanıcı sorumluluğundadır; kişisel yedek dosyalarınızı üçüncü kişilerle paylaşmamanızı öneririz.: You are responsible for backup files; we recommend not sharing them with third parties.
+  ? Yedekten geri yükleme satın alma durumunu değiştirmez. Satın almayı yeni cihazda geri yüklemek için Premium sayfasındaki “Satın alımları geri yükle” düğmesini kullanın.
+  : Restoring from a backup does not change purchase status. To restore a purchase on a new device, use the “Restore purchases” button on the Premium page.
+  10. Hatırlatıcılar ve bildirimler: 10. Reminders and notifications
+  ? Hatırlatıcılar cihazınızın bildirim sistemi üzerinden çalışır ve bildirim izni gerektirir. Pil optimizasyonu veya sistem kısıtlamaları nedeniyle bildirimler gecikebilir ya da gelmeyebilir.
+  : Reminders work through your device’s notification system and require notification permission. Notifications may be delayed or not delivered due to battery optimization or system restrictions.
+  11. Sorumluluk sınırı: 11. Limitation of liability
+  Uygulama olduğu gibi sunulur. İçerikleri doğru tutmak için özen gösteririz; hataları bize bildirebilirsiniz.: The app is provided as is. We take care to keep content accurate; you can report errors to us.
+  ? Cihazınızda, işletim sisteminde, mağaza platformunda veya ödeme sisteminde yaşanan kesintilerden doğan zararlardan Canomorph sorumlu değildir. Türk Borçlar Kanunu ve 6502 sayılı Kanun’dan doğan zorunlu sorumluluklar saklıdır.
+  : Canomorph is not responsible for losses caused by interruptions in your device, operating system, store platform or payment system. Mandatory liabilities under the Turkish Code of Obligations and the Consumer Protection Law are reserved.
+  ? Sınav takvimi ve sınav kuralları ÖSYM’nin sorumluluğundadır; ÖSYM duyurularının uygulamada yayınlanması Canomorph sorumluluğundadır. Sınav tarihlerinde gecikmeler olabilir; resmi ÖSYM tarihleri referans alınmalıdır.
+  : Exam calendars and exam rules are the responsibility of ÖSYM; publishing ÖSYM announcements in the app is the responsibility of Canomorph. Exam dates may be delayed, so official ÖSYM dates should be used as the reference.
+  12. Yaş sınırı: 12. Age limit
+  18 yaşından küçük kullanıcılar uygulamayı velisinin gözetiminde kullanmalıdır.: Users under 18 should use the app under parental supervision.
+  13. Değişiklik ve sonlandırma: 13. Changes and termination
+  ? Uygulamanın içeriklerini, özelliklerini veya kullanılabilirliğini değiştirebilir, ekleyebilir veya kaldırabiliriz. Uygulamayı dilediğiniz zaman kaldırabilirsiniz; bu durumda cihazınızdaki, yedeklenmemiş uygulama verileri silinir.
+  : We may change, add or remove the app’s content, features or availability. You may uninstall the app at any time; app data on your device that has not been saved in a backup is then deleted.
+  14. Uygulanacak hukuk ve yetkili merci: 14. Governing law and jurisdiction
+  ? Bu koşullar Türkiye Cumhuriyeti kanunlarına tabidir. Tüketici işlemlerinde 6502 sayılı Kanun’un zorunlu hükümleri saklıdır; uyuşmazlıklarda tüketici hakem heyetleri ve tüketici mahkemeleri yetkilidir.
+  : These terms are governed by the laws of the Republic of Turkey. The mandatory provisions of the Consumer Protection Law (No. 6502) are reserved; consumer arbitration committees and consumer courts are competent for disputes.
+  ? 'Sorunlar, öneriler ve hata bildirimleri için: <a href="mailto:canomorph@outlook.com">canomorph@outlook.com</a> ya da mağaza yorumlarınız. Satın alma, ödeme ve iade işlemleri için satın alımı yaptığınız mağaza ve bankanızla iletişime geçin.'
+  : 'For problems, suggestions and bug reports: <a href="mailto:canomorph@outlook.com">canomorph@outlook.com</a> or your store reviews. For purchase, payment and refund matters, contact the store where you made the purchase and your bank.'
+  Hakkında - CanoLang: About - CanoLang
+  CanoLang ve geliştiricisi Canomorph Creative hakkında.: About CanoLang and its developer, Canomorph Creative.
+  ? CanoLang, İngilizce öğrenenler için hazırlanmış çevrimdışı bir çalışma uygulamasıdır. Kelime kartları, phrasal verbs, paragraf okuma, cümle çevirisi ve deneme sınavlarını tek bir yerde bir araya getirir.
+  : CanoLang is an offline study app for learners of English. It brings vocabulary cards, phrasal verbs, reading passages, sentence translation and practice exams together in one place.
+  ? 'CanoLang''i geliştiren ekip: <strong>Canomorph Creative</strong>. Uygulama Türkçe ve İngilizce olarak kullanılabilir ve içerikleri zamanla genişletilecektir.'
+  : CanoLang is developed by <strong>Canomorph Creative</strong>. The app is available in Turkish and English, and its content will keep growing over time.
+  'Geliştirici web sitesi: <a href="https://canomorph.github.io">canomorph.github.io</a>': 'Developer website: <a href="https://canomorph.github.io">canomorph.github.io</a>'
+  Sınavlar hakkında: Disclaimer
+  ? CanoLang sınavlara hazırlık odaklı ÖSYM sınavlarının incelenmesi ile geliştirilen bir uygulamadır. ÖSYM ile bağlantısı yoktur; uygulamada belirtilen sınavlar ÖSYM tarafından yapılır.
+  : CanoLang is an app developed by analyzing ÖSYM exams with a focus on exam preparation. It is not affiliated with ÖSYM; the exams mentioned in the app are administered by ÖSYM.
+  ? Ayrıntılar için <a href="gizlilik.html">Gizlilik Politikası</a> ve <a href="kosullar.html">Hüküm ve Kullanım Koşulları</a> sayfalarına bakın.
+  : For details, see the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Use</a>.
+  İletişim - CanoLang: Contact - CanoLang
+  'CanoLang ile iletişim: destek, öneri ve hata bildirimleri için e-posta adresi.': 'Contact CanoLang: email address for support, suggestions and bug reports.'
+  Sorularınız, önerileriniz ve hata bildirimleriniz için bize yazabilirsiniz.: Write to us with your questions, suggestions or bug reports.
+  <strong>Canomorph Creative</strong>: <strong>Canomorph Creative</strong>
+  <strong>Mail:</strong> <a href="mailto:canomorph@outlook.com">canomorph@outlook.com</a>: <strong>Email:</strong> <a href="mailto:canomorph@outlook.com">canomorph@outlook.com</a>
+  <strong>Website:</strong> <a href="https://canomorph.github.io">canomorph.github.io</a>: <strong>Website:</strong> <a href="https://canomorph.github.io">canomorph.github.io</a>
+  ? Satın alma, ödeme ve iade işlemleri için lütfen satın alımı yaptığınız mağaza (Android için Google Play) ve bankanızla iletişime geçin.
+  : For purchase, payment and refund questions, please contact the store where you bought the app (Google Play for Android) and your bank.
+links:
+  ozellikler: features
+  sss: sss
+  indir: download
+  '#': '#'
+  ozellikler.html: features.html
+  surum-notlari.html: release-notes.html
+  gizlilik.html: privacy.html
+  kosullar.html: terms.html
+  hakkinda.html: about.html
+  iletisim.html: contact.html

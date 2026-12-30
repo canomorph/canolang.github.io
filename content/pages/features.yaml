@@ -1,0 +1,217 @@
+# Bu dosya bir sayfanın TÜRKÇE içeriğidir. Düzenleme notları için content/README.md dosyasına bakın.
+# text: satırındaki metin değiştirildiğinde İngilizce çevirisi otomatik üretilir.
+# tag: HTML etiketi, attrs: etiket özellikleri, text: metin, children: alt öğeler.
+key: features
+title: Özellikler - CanoLang
+description: CanoLang özellikleri
+body:
+- tag: section
+  attrs:
+    class: page
+  children:
+  - tag: div
+    children:
+    - tag: h1
+      text: Özellikler
+    - tag: p
+      attrs:
+        class: lead
+      text: CanoLang uygulamasının tüm çalışma özellikleri, bölümleri ve araçları
+    - tag: h2
+      attrs:
+        style: text-align:left
+      text: Kelime kartları
+    - tag: p
+      attrs:
+        class: lead
+        style: margin-left:0;text-align:left
+      text: YDS, YÖKDİL gibi farklı kategorilerde kelime çalışma listeleri
+    - tag: div
+      attrs:
+        class: features
+        style: padding-top:0
+      children:
+      - tag: div
+        attrs:
+          class: card
+        children:
+        - tag: h3
+          text: Öğren
+        - tag: p
+          text: Kelimeleri aynı anda farklı modlarda çalışarak öğrenin
+      - tag: div
+        attrs:
+          class: card
+        children:
+        - tag: h3
+          text: Kart
+        - tag: p
+          text: Flaş kartları inceleyerek kelimelere çalışın
+      - tag: div
+        attrs:
+          class: card
+        children:
+        - tag: h3
+          text: Test
+        - tag: p
+          text: Çoktan seçmeli sorularla kelime bilginizi test edin
+      - tag: div
+        attrs:
+          class: card
+        children:
+        - tag: h3
+          text: Yazarak çalış
+        - tag: p
+          text: Anlamı yazarak kelimeleri hatırlama pratiği yapın
+      - tag: div
+        attrs:
+          class: card
+        children:
+        - tag: h3
+          text: Doğru/Yanlış
+        - tag: p
+          text: Kelime ve anlam eşleşmelerini bilip bilmediğinizi öğrenin
+      - tag: div
+        attrs:
+          class: card
+        children:
+        - tag: h3
+          text: İlerleme Takibi
+        - tag: p
+          text: Öğrenme durumunuzu takip edin
+    - tag: h2
+      attrs:
+        style: text-align:left
+      text: Phrasal verbs
+    - tag: p
+      attrs:
+        class: lead
+        style: margin-left:0;text-align:left
+      text: YDS, YÖKDİL gibi farklı kategorilerde phrasal verb listeleri
+    - tag: div
+      attrs:
+        class: features
+        style: padding-top:0
+      children:
+      - tag: div
+        attrs:
+          class: card
+        children:
+        - tag: h3
+          text: Öğren
+        - tag: p
+          text: Phrasal verbleri aynı anda farklı modlarda çalışarak öğrenin
+      - tag: div
+        attrs:
+          class: card
+        children:
+        - tag: h3
+          text: Kart
+        - tag: p
+          text: Flaş kartları inceleyerek phrasal verblere çalışın
+      - tag: div
+        attrs:
+          class: card
+        children:
+        - tag: h3
+          text: Test
+        - tag: p
+          text: Çoktan seçmeli sorularla phrasal verb bilginizi test edin
+      - tag: div
+        attrs:
+          class: card
+        children:
+        - tag: h3
+          text: Yazarak çalış
+        - tag: p
+          text: Anlamları yazarak phrasal verbleri hatırlama pratiği yapın
+      - tag: div
+        attrs:
+          class: card
+        children:
+        - tag: h3
+          text: Doğru/Yanlış
+        - tag: p
+          text: Phrasal verb ve anlam eşleşmelerini bilip bilmediğinizi öğrenin
+      - tag: div
+        attrs:
+          class: card
+        children:
+        - tag: h3
+          text: İlerleme Takibi
+        - tag: p
+          text: Öğrenme durumunuzu takip edin
+    - tag: h2
+      attrs:
+        style: text-align:left
+      text: Paragraf okuma
+    - tag: p
+      attrs:
+        class: lead
+        style: margin-left:0;text-align:left
+      text: Sosyal, Fen ve Sağlık kategorilerde paragraf okuma çalışmaları yapın
+    - tag: h2
+      attrs:
+        style: text-align:left
+      text: Cümle çevirisi
+    - tag: p
+      attrs:
+        class: lead
+        style: margin-left:0;text-align:left
+      text: Konu ve seviyeye göre cümleleri yazarak çevirin; doğru çeviriyle karşılaştırın.
+    - tag: h2
+      attrs:
+        style: text-align:left
+      text: Deneme sınavları
+    - tag: p
+      attrs:
+        class: lead
+        style: margin-left:0;text-align:left
+      text: Gerçek sınav soru tipleri ile kısaltılmış denemeler çözün
+    - tag: div
+      attrs:
+        class: features
+        style: padding-top:0
+      children:
+      - tag: div
+        attrs:
+          class: card
+        children:
+        - tag: h3
+          text: Sorular
+        - tag: p
+          text: 40 soruluk denemeler, kelimeden gramere ve paragraflara kadar çeşitli konularda düzenlenmiştir
+      - tag: div
+        attrs:
+          class: card
+        children:
+        - tag: h3
+          text: Süre
+        - tag: p
+          text: 40 soruluk YDS'nin yarı uzunluğunda bir sınavı 90 dakika içinde çözün
+      - tag: div
+        attrs:
+          class: card
+        children:
+        - tag: h3
+          text: Puan
+        - tag: p
+          text: Doğru cevapların hesaplaması ile puanınız 100 üzerinden hesaplanır
+    - tag: h2
+      attrs:
+        style: text-align:left
+      text: Sınav takvimi, ilerleme ve hatırlatıcılar
+    - tag: div
+      attrs:
+        class: legal
+      children:
+      - tag: ul
+        children:
+        - tag: li
+          text: Yaklaşan ve başvuru dönemindeki sınavları takip edin, sınavı takviminize ekleyin.
+        - tag: li
+          text: 'Modül başına günlük hedef belirleyin (varsayılan: modül başına 5, toplam 20).'
+        - tag: li
+          text: Tek seferlik veya günlük çalışma hatırlatıcıları kurun. Sessiz saatler varsayılan olarak 23:00–08:00.
+        - tag: li
+          text: İlerlemenizi ve ayarlarınızı yedekleyin, dilediğinizde geri yükleyin.

@@ -1,0 +1,36 @@
+# Bu dosya bir sayfanın TÜRKÇE içeriğidir. Düzenleme notları için content/README.md dosyasına bakın.
+# text: satırındaki metin değiştirildiğinde İngilizce çevirisi otomatik üretilir.
+# tag: HTML etiketi, attrs: etiket özellikleri, text: metin, children: alt öğeler.
+key: contact
+title: İletişim - CanoLang
+description: 'CanoLang ile iletişim: destek, öneri ve hata bildirimleri için e-posta adresi.'
+body:
+- tag: section
+  attrs:
+    class: page
+  children:
+  - tag: div
+    attrs:
+      class: legal
+    children:
+    - tag: h1
+      text: İletişim
+    - tag: p
+      attrs:
+        class: lead
+      text: Sorularınız, önerileriniz ve hata bildirimleriniz için bize yazabilirsiniz.
+    - tag: div
+      attrs:
+        class: card
+      children:
+      - tag: p
+        text: <strong>Canomorph Creative</strong>
+      - tag: p
+        text: <strong>Mail:</strong> <a href="mailto:canomorph@outlook.com">canomorph@outlook.com</a>
+      - tag: p
+        text: <strong>Website:</strong> <a href="https://canomorph.github.io">canomorph.github.io</a>
+    - tag: p
+      attrs:
+        class: muted
+        style: margin-top:18px
+      text: Satın alma, ödeme ve iade işlemleri için lütfen satın alımı yaptığınız mağaza (Android için Google Play) ve bankanızla iletişime geçin.

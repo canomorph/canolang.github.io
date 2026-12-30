@@ -1,0 +1,29 @@
+# Bu dosya bir sayfanın TÜRKÇE içeriğidir. Düzenleme notları için content/README.md dosyasına bakın.
+# text: satırındaki metin değiştirildiğinde İngilizce çevirisi otomatik üretilir.
+# tag: HTML etiketi, attrs: etiket özellikleri, text: metin, children: alt öğeler.
+key: about
+title: Hakkında - CanoLang
+description: CanoLang ve geliştiricisi Canomorph Creative hakkında.
+body:
+- tag: section
+  attrs:
+    class: page
+  children:
+  - tag: div
+    attrs:
+      class: legal
+    children:
+    - tag: h1
+      text: Hakkında
+    - tag: p
+      text: CanoLang, İngilizce öğrenenler için hazırlanmış çevrimdışı bir çalışma uygulamasıdır. Kelime kartları, phrasal verbs, paragraf okuma, cümle çevirisi ve deneme sınavlarını tek bir yerde bir araya getirir.
+    - tag: p
+      text: 'CanoLang''i geliştiren ekip: <strong>Canomorph Creative</strong>. Uygulama Türkçe ve İngilizce olarak kullanılabilir ve içerikleri zamanla genişletilecektir.'
+    - tag: p
+      text: 'Geliştirici web sitesi: <a href="https://canomorph.github.io">canomorph.github.io</a>'
+    - tag: h2
+      text: Sınavlar hakkında
+    - tag: p
+      text: CanoLang sınavlara hazırlık odaklı ÖSYM sınavlarının incelenmesi ile geliştirilen bir uygulamadır. ÖSYM ile bağlantısı yoktur; uygulamada belirtilen sınavlar ÖSYM tarafından yapılır.
+    - tag: p
+      text: Ayrıntılar için <a href="gizlilik.html">Gizlilik Politikası</a> ve <a href="kosullar.html">Hüküm ve Kullanım Koşulları</a> sayfalarına bakın.

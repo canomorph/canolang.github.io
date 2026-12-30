@@ -1,0 +1,51 @@
+# Site genel ayarları: adres, menü, alt bilgi ve sayfa eşleşmeleri.
+# Menüye yeni sayfa eklemek için nav bölümüne ve pages bölümüne satır ekleyin.
+# Ayrıntılar için content/README.md dosyasına bakın.
+site:
+  url: https://canomorph.github.io/canolang.github.io/
+  brand: CanoLang
+  default_lang: tr
+nav:
+- page: features
+  label: Özellikler
+- page: releases
+  label: Sürüm Notları
+- page: privacy
+  label: Gizlilik Politikası
+- page: terms
+  label: Kullanım Koşulları
+- page: about
+  label: Hakkında
+- page: contact
+  label: İletişim
+footer:
+  copyright: © <span class="year"></span> CanoLang · Tüm hakları saklıdır.
+pages:
+- key: home
+  tr: index.html
+  en: index.html
+  source: pages/home.yaml
+- key: features
+  tr: ozellikler.html
+  en: features.html
+  source: pages/features.yaml
+- key: releases
+  tr: surum-notlari.html
+  en: release-notes.html
+  source: pages/releases.yaml
+- key: privacy
+  tr: gizlilik.html
+  en: privacy.html
+  source: pages/privacy.yaml
+- key: terms
+  tr: kosullar.html
+  en: terms.html
+  source: pages/terms.yaml
+- key: about
+  tr: hakkinda.html
+  en: about.html
+  source: pages/about.yaml
+- key: contact
+  tr: iletisim.html
+  en: contact.html
+  source: pages/contact.yaml
