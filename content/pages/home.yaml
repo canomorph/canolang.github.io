@@ -289,7 +289,7 @@ body:
       - tag: div
         attrs:
           class: stores
-        text: <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.canomorph.canolang"><img src="../assets/img/badges/google-play-tr.png" alt="Hemen İndirin - Google Play"></a>
+        text: <a class="store-badge" target="blank" href="https://play.google.com/store/apps/details?id=com.canomorph.canolang"><img src="../assets/img/badges/google-play-tr.png" alt="Hemen İndirin - Google Play"></a>
     - tag: div
       attrs:
         class: dl-card
